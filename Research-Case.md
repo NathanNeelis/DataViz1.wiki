@@ -109,7 +109,7 @@ bron: [Wat maakt Nederland tot Nederland?](https://www.trouw.nl/nieuws/wat-maakt
 > Als belangrijke tradities voor onze identiteit komen Koningsdag, de Elfstedentocht, oliebollen en de Nederlandse Vlag voor. Sinterklaas staat volgens dit onderzoek op de derde plaats voor het karakteristiekst voor Nederland.  
 
 
-**Artikel: Draagvlak voor traditionele Zwarte Piet loopt terug**
+**Artikel: Draagvlak voor traditionele Zwarte Piet loopt terug**  
 Door: Lisette van Vliet, Gijs Rademaker  
 Datum: 22-11-2017  
 Geraadpleegd op: 07-09-2020  
