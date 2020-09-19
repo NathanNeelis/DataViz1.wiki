@@ -38,7 +38,7 @@ Soort artikel: Wetenschappelijk
 Geschreven door: Nancy Jouwe  
 Datum: 02-2016 (PDF meta data)  
 Geraadpleegd op: 10-09-2020  
-Bron: [Gevangen in een paradox: racisme in Nederland](https://www.academia.edu/21447429/Gevangen_in_een_paradox_racisme_in_Nederland)
+Bron: [Gevangen in een paradox: racisme in Nederland](https://www.academia.edu/21447429/Gevangen_in_een_paradox_racisme_in_Nederland)  
 Uitgebreide samenvatting: [Hier een lange samenvatting](https://github.com/NathanNeelis/DataViz2/wiki/Gevangen-in-een-paradox-racisme-in-Nederland---Nancy-Jouwe)
 
 > **Korte samenvatting:**  
@@ -49,7 +49,7 @@ De strijd tegen racisme speelt al heel lang en is sinds de tweede wereld oorlog 
 Soort artikel: Wetenschappelijk   
 Geschreven door: Eline Mestdagh (2018)  
 Geraadpleegd op: 10-09-2020   
-Bron: [Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Nederland](https://www.academia.edu/39774197/Over_Zwarte_Piet_Erkenning_en_Historisch_Onrecht_in_Postkoloniaal_Nederland)   
+Bron: [Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Nederland](https://www.academia.edu/39774197/Over_Zwarte_Piet_Erkenning_en_Historisch_Onrecht_in_Postkoloniaal_Nederland)    
 
 > **Samenvatting:**  
 > Het sinterklaas feest:  
