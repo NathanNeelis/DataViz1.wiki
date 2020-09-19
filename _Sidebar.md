@@ -6,5 +6,5 @@
 > [:question: Onderzoeksvragen](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#Onderzoeksvragen)  
 > [:mag: Zoektermen](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#Zoektermen)  
 > [:microscope: Wetenschappelijke artikelen](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#artikelen)  
-> [:microphone: Journalastieke artikelen](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#artikelen)  
+> [:microphone: Journalastieke artikelen](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#artikel-wat-maakt-nederland-tot-nederland-over-identiteit-blijken-we-verrassend-eensgezind)  
 > [:globe_with_meridians: Datasets](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#datasets)  
