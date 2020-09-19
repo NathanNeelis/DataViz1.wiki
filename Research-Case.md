@@ -214,6 +214,23 @@ Bron:[Draagvlak voor traditionele Zwarte Piet loopt terug](https://eenvandaag.av
 >   
 > Er is nog veel verdeeldheid over de verschillende verschijningsvormen van de pieten. Vooral de witte piet roept weerstand op. Veel mensen stellen de vergelijking wit en zwart juist de nadruk legt op de huidskleur, terwijl dat juist niet de bedoeling is. Ook is de herkenbaarheid van de pieten dan een probleem.  
 
+#### Interne validiteit
+Peiling onder 38.000 mensen. Peiling al meerdere jaren gehouden (2013 - 2017).  
+Artikel uit 2017, redelijk recent maar er is een grote kans dat de resultaten nu der dag weer zullen verschillen.  
+Ook zijn in de video verschillende opinies te zien van de voor en tegenpartij. Dit kan je zien als interview resultaten op video. Maar hier zie je slechts een fragment van.  
+
+#### Externe Validiteit
+Gijs Rademaker geeft aan in de video die bij het artikel hoort dat de resultaten maar weinig mensen bevatten met een migratie achtergrond. Toch wordt in het artikel zelf hier geen aandacht aan besteed maar worden deze resultaten laten zien als deze 38.000 mensen vinden. Maar blijkbaar zijn hier maar enkele honderden van die mensen met een migratie achtergrond vertegenwoordigen. "Een onder vertegenwoordigd groep. Maar enkele honderden Nederlands met een migratie achtergrond. Dit zijn er te weinig om harde uitspraken over te doen" aldus Rademaker.  
+
+#### Bias
+Eigenlijk geef ik het al in de externe validiteit aan. Er zit een bias op dit artikel van **"not enough meaning"**. Er is te weinig data om een goed beeld te krijgen van wat heel Nederland nou vindt. Wel geeft het een goed beeld wat de Nederlander vind zonder een migratie achtergrond.  
+
+
+#### Conclusie
+Dat er in de video wel wordt aangegeven dat een bepaalde groep, die in deze opinie peiling volgens mij een hele grote rol speelt, onder vertegenwoordigd is vind ik goed. Zo kan ik zelf kritisch een eigen oordeel vellen over deze resultaten. Maar dat dit niet wordt verteld in het artikel zelf, is eigenlijk heel raar. Dan zou je bijna kunnen zeggen dat ook de bias **"Too much information"** zou gelden omdat er bepaalde informatie wordt weggelaten die van grote invloed is op de resultaten.  
+Wel vind ik het artikel en de resultaten van het onderzoek interessant om te zien dat het draagvlak voor de traditionele zwarte piet over de verloop van jaren terug loopt. Maar is dit omdat er steeds meer mensen met een migratie achtergrond mee doen aan de peilingen? Of is dit omdat steeds meer Nederlanders zonder migratie achtergrond toch van mening veranderd?  
+
+
 ### Artikel: De meest gebruikte argumenten voor Zwarte Piet en enkele argumenten daar tegen.
 Soort artikel: Journalastiek  
 Door:Nederland Wordt Beter  
@@ -235,7 +252,21 @@ Bron: [De meest gebruikte argumenten](https://nederlandwordtbeter.nl/wp-content/
 > * Zwarte Piet is zwart van de schoorsteen  
 > Dat verklaard niet de rode lippen, kroeshaar, gouden oorbellen en verbazingwekkend schone pakjes.  
 
-> Dit waren de meest interessante argumenten, er zijn er nog een aantal. Door dit te lezen wordt je wel echt in de schoenen van de anti-Piet beweging meegenomen. Dit geeft mij een goed beeld hoe deze beweging met de argumenten van de pro-Piet beweging om gaan.
+> Dit waren de meest interessante argumenten, er zijn er nog een aantal. Door dit te lezen wordt je wel echt in de schoenen van de anti-Piet beweging meegenomen. Dit geeft mij een goed beeld hoe deze beweging met de argumenten van de pro-Piet beweging om gaan.  
+ 
+#### Interne validiteit
+Er is geen interen validiteit. Het enige onderzoek wat volgens mij is gedaan is wat de argumenten van de voorstanders van Zwarte Piet zijn. Dit is in zijn totaal een opinie stuk.  
+
+#### Externe validiteit
+Er wordt op grote schaal gegeneraliseerd omdat de auteur spreekt vanuit een "we" persoonlijkheid als zijnde dat ze voor iedereen spreekt die voor, tegen of zelfs alleen het sinterklaasfeest viert.  
+
+#### Bias
+Dit artikel is een grote Bias. Namelijk de **"what should we remember"**.   
+Het is overduidelijk dit de auteur iemand is die tegen de traditionele Zwarte Piet is. Ze pakt de argumenten die "voor" Zwarte Piet zijn en gaat hier een betoog op geven.  
+
+#### Conclusie
+Normaal gesproken zijn dit niet de meest informatieve artikelen. Er is geen onderzoek gedaan, en er zijn zeer zeker geen goede resultaten. Maar wat dit artikel wel interessant maakt is het feit dat iemand hier zijn ongezuiverde mening weergeeft op de argumenten van de voorstanders. Ondanks je hier weinig gegronde conclusies uit kan trekken kan je met dit artikel wel jezelf inleven in iemand die tegen Zwarte Piet is. Verassend is ook, dat dit door een blank iemand geschreven is. Dit bewijst dan wel weer dat niet alleen mensen met een getinte huid tegen de traditionele Zwarte Piet zijn.  
+
 
 ### Artikel: Waarom velen Piet juist zwart willen houden  
 Soort artikel: Journalastiek  
@@ -246,7 +277,22 @@ Bron: [Waarom velen Piet juist zwart willen houden](https://eenvandaag.avrotros.
 > **Samenvatting:**  
 > Twee op de drie mensen wil Zwarte Piet houden. Blijkt uit onderzoek van EenVandaag.
 > De afgelopen jaren wilden steeds minder mensen vasthouden aan de traditionele Zwarte Piet, maar die trend stop dit jaar. Een veel voorkomende reden is de felheid waarmee de Anti-Piet demonstranten hun gelijk proberen te halen. Mensen hebben het gevoel dat dit steeds fanatieker en brutaler wordt. Zelfs de mensen die snappen waar de onvrede vandaan komt, zijn koppiger geworden. De ondervraagden nee het zeer kwalijk dat kinderen getuige moeten zijn van het gedoe rond het sinterklaasfeest. Vooral demonstraties tijdens de intocht gaan echt te ver. Zelfs als dit vreedzaam verloopt is toch 67 procent het hier mee oneens.  
-> Tot slot blijkt de discussie over Zwarte Piet een traditie te worden. En de ondervraagden zien een toename is brutaliteit in de acties van de demonstranten. Een verdere escalatie blijkt aannemelijker dan een compromis.  
+> Tot slot blijkt de discussie over Zwarte Piet een traditie te worden. En de ondervraagden zien een toename is brutaliteit in de acties van de demonstranten. Een verdere escalatie blijkt aannemelijker dan een compromis. 
+
+#### Interne validiteit
+Onderzoek door EenVandaag opiniepanel. 40.315 deelnemers in eind november 2018.
+Waarvan 786 Nederlanders van een Surinaamse of Antilliaanse afkomst.  
+
+Je ziet dat er al een grotere groep mee doet aan de opiniepeilingen. Maar een groep van 786 tegen 40.000 deelnemers is natuurlijk nog steeds erg weinig. Wel kan het goed zijn dat van deze 40.000 nog een bepaalde hoeveelheid wel mensen met een migratie achtergrond zijn. Dat staat niet beschreven. 
+
+#### Externe validiteit
+De groepen zijn in het onderzoek nu los van elkaar getrokken. Er worden resultaten weergeven van de Nederlanders en aparte resultaten van Nederlandsers van Surinaamse of Antilliaanse afkomst.  
+
+#### Bias
+De groepen zijn natuurlijk nog niet even verdeeld, maar er zijn nu wel verschillende resultaten voor de bepaalde groepen. Die beide toch ook in percentages worden uitgeschreven. Dit geeft best wel een goed beeld van de resultaten.  
+
+#### Conclusie
+Dit artikel geeft naar mijn inzien een juiste representatie van de resultaten. Het klopt dat de groepen nog niet even verdeeld zijn, maar er is al een stuk meer aan gedaan om de resultaten van beide groepen te weergeven. Het is niet 100% waterdicht, maar het is een grote stap in de goede richting. Hierbij concludeer ik dit artikel dan ook als een bruikbaar artikel waar goede resultaten in zijn af te lezen.   
 
 
 ### Artikel: Voor- en tegenstanders van Zwarte Piet zijn beide racistisch en discriminerend bezig  
@@ -257,7 +303,21 @@ Bron: [Voor- en tegenstanders van Zwarte Piet](https://joop.bnnvara.nl/opinies/v
 
 > **Samenvatting:**   
 > In dit artikel schrijft Celal over een interview met zijn kinderen over de zwartepieten discussie. Het komt er in het interview op neer dat ondanks de getinte kleur van de kinderen, ze het zelf stom vinden dat er zoveel discussie gaande is over de Zwarte Piet. Celal concludeert dat de tegenstanders van Zwarte Piet hun kinderen willen beschermen door zo'n 'racistisch' kinderfeest als Sinterklaas te verstoren. Ze zoeken de confrontatie met de politie en reageren agressies en gewelddadig. "Zwarte Piet is een traditie en heeft niets te maken met de specifiek Nederlandse identiteit en cultuur, want ook migrantenkinderen krijgen graag cadeautjes en vinden het Sinterklaasfeest prachtig" aldus Celal (2018).  
-> Tot slot geeft hij aan dat de media, journalisten en groeperingen al naar gelang hun voorkeur de voor- en tegenstanders van Zwarte Piet als helden en slachtoffers zien. Maar er zijn geen slachtoffers en geen helden concludeert Celal. 
+> Tot slot geeft hij aan dat de media, journalisten en groeperingen al naar gelang hun voorkeur de voor- en tegenstanders van Zwarte Piet als helden en slachtoffers zien. Maar er zijn geen slachtoffers en geen helden concludeert Altuntas. 
+
+#### Interne validiteit
+Interview met de auteur zijn kinderen.  
+_"Een lunchgesprek tussen mijn dochters Havin, Avsin en mij is natuurlijk geen wetenschappelijk onderzoek maar kan wel een indicatie geven"_ aldus Altuntas (2018).
+Verder is dit een opinie artikel zonder echte onderbouwingen.  
+
+#### Externe validiteit
+Altuntas generaliseert de mening van zijn getinte kinderen voor alle kinderen met een getinte huidskleur. _"In tegenstelling tot de doelgroep van Klaas en Piet: de talloze kinderen, en dat zijn niet alleen mijn twee dochters, die aan dat hele gedoe van zogenaamde volwassenen geen boodschap hebben"_ aldus Altuntas (2018).  
+
+#### Bias
+Het is duidelijk dat dit artikel door iemand is geschreven die de discussies, demonstraties en geweld dat hierbij komt kijken zat is. Zijn kinderen geven zelf aan geen problemen te hebben, maar dit staat uitgeschreven. Een audio of video fragment van dit interview is niet beschikbaar.   
+
+#### Conclusie
+Naar mijn mening is dit artikel interessant omdat het een tegen geluid geeft van een getint iemand. Maar echt onderbouwd zijn de argumenten niet. Wel geeft dit artikel een duidelijk beeld van een derde partij. Niet de voor of tegenstander maar eigenlijk gewoon iemand die het hele gezeur erover zat is. Nu kan ik mijn volgende bewering niet onderbouwen, maar ik vermoed dat deze groep een heel stuk groter is dat alle artikelen en cijfers mij tot nu toe laten zien. Wel maakt Altuntas een goed punt, dit is een discussie van volwassenen waar kinderen de dupe van zijn.  
 
 ### NEW Artikel: Kamer wil geen regels voor Zwarte Piet  
 Soort artikel: Journalastiek  
