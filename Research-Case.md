@@ -33,9 +33,8 @@ Toch was dit wel even lastig om echt te documentere, als je namelijk een wetensc
 
 ## Artikelen
 
-### Wetenschappelijke artikelen
-
-**Artikel: Gevangen in een paradox racisme in Nederland**  
+### Artikel: Gevangen in een paradox racisme in Nederland
+Soort artikel: Wetenschappelijk   
 Geschreven door: Nancy Jouwe  
 Datum: 02-2016 (PDF meta data)  
 Geraadpleegd op: 10-09-2020  
@@ -46,7 +45,8 @@ Uitgebreide samenvatting: [Hier een lange samenvatting](https://github.com/Natha
 Racisme is: Het geloof iedereen van een ras bepaalde characterestieken, capaciteiten, of kwaliteiten specifiek tot dat ras heeft. Voornamelijk zo dat dit ras hierdoor onderscheiden wordt als minder goed of beter dan andere rassen (Oxford English Dictonary).
 De strijd tegen racisme speelt al heel lang en is sinds de tweede wereld oorlog weer prominent aanwezig in onze Nederlandse samenleving. De grootste trigger in deze strijd is het Sinterklaasfeest met zijn Zwarte Pieten. Ook op internationaal gebied (VN) worden er vraagtekens gezet bij dit feest. In ons land zijn verschillende figuren die het debat leiden tegen het feest omdat naar hun woorden het Sinterklaas feest ons herinnerd aan het koloniaal en slavernij verleden en omdat het gebruikt wordt in racistische leuzen tegen zwarte mensen. Het meest recente voorbeeld van de strijd tegen deze racisme is het #BlackLivesMatter dat al sinds 2015 in Nederland actief is.  
 
-**Artikel: Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Nederland**  
+### Artikel: Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Nederland
+Soort artikel: Wetenschappelijk   
 Geschreven door: Eline Mestdagh (2018)  
 Geraadpleegd op: 10-09-2020   
 Bron: [Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Nederland](https://d1wqtxts1xzle7.cloudfront.net/60441021/Mestdagh_Eline_Over_Zwarte_Piet__erkenning_en_historisch_onrecht_2018.pdf?1567182357=&response-content-disposition=inline%3B+filename%3DOver_Zwarte_Piet_Erkenning_en_Historisch.pdf&Expires=1599741673&Signature=ddkWU61V7hJB0Jog6RsTBv-B~PyeTVrAKsTXzgfn9XFKBYbmuAO1qFPvX5HPtzre95zQ-W08x1RX9~eyB4zOdOQ628GV-6N9SKU0MJnwp8GNY2FoVGkQodvTFEomKUjW2nNN7Ww8DlvnAiojzwcrJ9VgLSKkUOCJ2vMD6QDf8aOEtZbqmP0wXzpjWypeqmcgN9riT3Sx6czL8nONrYVdbDKsEB2gsNZrMGi3N6XA7aYq6EPf7x~vbt6HvEUTkSJbM-BJHsPCmXv0A8q1GY9wDkcjdWQnH5en4GdeEU6qRggXiq1AYi~rvxfguOTAHpu7BE7v0UckOCt6yxZ6bsIAqw__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA)  
@@ -59,7 +59,8 @@ Bron: [Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Neder
 > "Een gebrek aan erkenning voor het Nederlandse slavernijverleden".
 > De conclusie die Mestdagh trekt in de discussie tegen Zwarte Piet is dat het een manifestatie is van wat internationale academici 'erkenningspolitiek' noemen. Hij toont aan hoe Zwarte Piet moet worden bestudeerd in de context van een veel oudere strijd van Afro-Nederlanders. Zij streven naar aanvaarding als evenwaardige Nederlandse Burgers. Belangrijk daarin is dat 'hun' geschiedenis, inclusief het Nederlandse slavernij verleden, als een volwaardig onderdeel van het Nederlandse verleden en heden wordt erkend.
 
-**Artikel: Vragen over Zwarte Piet**  
+### Artikel: Vragen over Zwarte Piet
+Soort artikel: Wetenschappelijk   
 gepubliceerd op 30-11-2018; herziene versie van een tekst uit 2013  
 Geschreven door: Meertens Instituut  
 Geraadpleegd op: 10-09-2020  
@@ -70,7 +71,8 @@ Bron: [Vragen over Zwarte Piet](https://www.meertens.knaw.nl/cms/nl/onderzoek/fa
 > Sinds 2015 is het Sinterklaasfeest ook cultureel erfgoed geworden.  
 > In de geschiedenis van het Sinterklaasfeest komt naar voren dat de eerste afbeelding uit 1850 komt en deze komt voor in het prentenboek van Jan Schenkmans. Voor Schenkmans was de zwarte piet niet zwart van roet, maar zwart van kleur. Dit is een belangrijk punt in de Zwarte Piet controverse en de voorstanders claimen dat de Zwarte Piet zwart is van roet door de schoorsteen. Vandaar ook de hedendaagse roetveegpiet.  
 
-**Artikel: Sinterklaas en Kerstmis. Verschillen, veranderingen, verklaringen**  
+### Artikel: Sinterklaas en Kerstmis. Verschillen, veranderingen, verklaringen  
+Soort artikel: Wetenschappelijk   
 Door: John Hesloot (1996).  
 Geraadpleegd op: 10-09-2020   
 Bron: [Sinterklaas en Kerstmis](https://pure.knaw.nl/ws/files/462178/JHSinterklaasResp20321_001.pdf)  
@@ -81,7 +83,8 @@ Bron: [Sinterklaas en Kerstmis](https://pure.knaw.nl/ws/files/462178/JHSinterkla
 > Idealen van het Sinterklaasfeest  
 > Sinterklaas de goedgeefsheid in persoon. "We zorgen zelf, door elkaar cadeaus te geven, ervoor dat we delen en iets voor elkaar over hebben". Sinterklaas staat voor "onbaatzuchtigheid, aan je medemens denken". Spontaniteit, het onverwachte en verrassende worden daarbij door de ontvangers vooral gewaardeerd. Het bijzondere van Sinterklaas is dat hij "geeft om alle kinderen ongeacht geloof, kleur, sociale achtergrond, lief of stout iedereen krijgt iets.  
 
-**Artikel: Zwarte piet als splijtzwam**  
+### Artikel: Zwarte piet als splijtzwam  
+Soort artikel: Wetenschappelijk  
 Door: Willem van ’t Spijker  
 Datum: 29 maart 2019  
 Geraadpleegd op: 10-09-2020  
@@ -92,10 +95,9 @@ bron: [Zwarte piet als splijtzwam](https://dspace.library.uu.nl/handle/1874/3808
   
 > W. Van 't Spijker (2019) zegt hierover; "Controverse over iemand Zwarte Piet noemen is niet hetzelfde als protest tegen het uiterlijk van Zwarte Piet, maar wordt door de tegenstanders van Zwarte Piet wel als zodanig naar verwezen".   
 
-
-### Journalastieke artikelen
   
-**Artikel: Wat maakt Nederland tot Nederland? Over identiteit blijken we verrassend eensgezind**  
+### Artikel: Wat maakt Nederland tot Nederland? Over identiteit blijken we verrassend eensgezind 
+Soort artikel: Journalastiek  
 Door: Barbara Vollebregt  
 Datum: 26 juni 2019, 8:13  
 Geraadpleegd op: 06-09-2020  
@@ -109,7 +111,8 @@ bron: [Wat maakt Nederland tot Nederland?](https://www.trouw.nl/nieuws/wat-maakt
 > Als belangrijke tradities voor onze identiteit komen Koningsdag, de Elfstedentocht, oliebollen en de Nederlandse Vlag voor. Sinterklaas staat volgens dit onderzoek op de derde plaats voor het karakteristiekst voor Nederland.  
 
 
-**Artikel: Draagvlak voor traditionele Zwarte Piet loopt terug**  
+### Artikel: Draagvlak voor traditionele Zwarte Piet loopt terug  
+Soort artikel: Journalastiek  
 Door: Lisette van Vliet, Gijs Rademaker  
 Datum: 22-11-2017  
 Geraadpleegd op: 07-09-2020  
@@ -121,7 +124,8 @@ Bron:[Draagvlak voor traditionele Zwarte Piet loopt terug](https://eenvandaag.av
 >   
 > Er is nog veel verdeeldheid over de verschillende verschijningsvormen van de pieten. Vooral de witte piet roept weerstand op. Veel mensen stellen de vergelijking wit en zwart juist de nadruk legt op de huidskleur, terwijl dat juist niet de bedoeling is. Ook is de herkenbaarheid van de pieten dan een probleem.  
 
-**Artikel: De meest gebruikte argumenten voor Zwarte Piet en enkele argumenten daar tegen.**  
+### Artikel: De meest gebruikte argumenten voor Zwarte Piet en enkele argumenten daar tegen.
+Soort artikel: Journalastiek  
 Door:Nederland Wordt Beter  
 Datum: 05 2015  
 Geraadpleegd op: 10-09-2020  
@@ -143,7 +147,8 @@ Bron: [De meest gebruikte argumenten](https://nederlandwordtbeter.nl/wp-content/
 
 > Dit waren de meest interessante argumenten, er zijn er nog een aantal. Door dit te lezen wordt je wel echt in de schoenen van de anti-Piet beweging meegenomen. Dit geeft mij een goed beeld hoe deze beweging met de argumenten van de pro-Piet beweging om gaan.
 
-**Artikel: Waarom velen Piet juist zwart willen houden**  
+### Artikel: Waarom velen Piet juist zwart willen houden  
+Soort artikel: Journalastiek  
 Door: Jeroen Kester  
 Datum: 16-11-2018  
 Bron: [Waarom velen Piet juist zwart willen houden](https://eenvandaag.avrotros.nl/panels/opiniepanel/alle-uitslagen/item/waarom-velen-piet-juist-zwart-willen-houden/)  
@@ -154,7 +159,8 @@ Bron: [Waarom velen Piet juist zwart willen houden](https://eenvandaag.avrotros.
 > Tot slot blijkt de discussie over Zwarte Piet een traditie te worden. En de ondervraagden zien een toename is brutaliteit in de acties van de demonstranten. Een verdere escalatie blijkt aannemelijker dan een compromis.  
 
 
-**Artikel: Voor- en tegenstanders van Zwarte Piet zijn beide racistisch en discriminerend bezig**  
+### Artikel: Voor- en tegenstanders van Zwarte Piet zijn beide racistisch en discriminerend bezig  
+Soort artikel: Journalastiek  
 Door: Celal Altuntas  
 Datum: 23 oktober 2018  
 Bron: [Voor- en tegenstanders van Zwarte Piet](https://joop.bnnvara.nl/opinies/voor-en-tegenstanders-van-zwarte-piet-zijn-beide-racistisch-en-discriminerend-bezig)  
@@ -163,11 +169,12 @@ Bron: [Voor- en tegenstanders van Zwarte Piet](https://joop.bnnvara.nl/opinies/v
 > In dit artikel schrijft Celal over een interview met zijn kinderen over de zwartepieten discussie. Het komt er in het interview op neer dat ondanks de getinte kleur van de kinderen, ze het zelf stom vinden dat er zoveel discussie gaande is over de Zwarte Piet. Celal concludeert dat de tegenstanders van Zwarte Piet hun kinderen willen beschermen door zo'n 'racistisch' kinderfeest als Sinterklaas te verstoren. Ze zoeken de confrontatie met de politie en reageren agressies en gewelddadig. "Zwarte Piet is een traditie en heeft niets te maken met de specifiek Nederlandse identiteit en cultuur, want ook migrantenkinderen krijgen graag cadeautjes en vinden het Sinterklaasfeest prachtig" aldus Celal (2018).  
 > Tot slot geeft hij aan dat de media, journalisten en groeperingen al naar gelang hun voorkeur de voor- en tegenstanders van Zwarte Piet als helden en slachtoffers zien. Maar er zijn geen slachtoffers en geen helden concludeert Celal. 
 
-**Artikel: Kamer wil geen regels voor Zwarte Piet**
-Door: tobias den Hartog
-Datum: 16-02-2017
-Bron: [Kamer wil geen regels voor Zwarte Piet](https://www.ad.nl/binnenland/kamer-wil-geen-regels-voor-zwarte-piet~af2be083/?referrer=https%3A%2F%2Fwww.google.com%2F)
-
+### NEW Artikel: Kamer wil geen regels voor Zwarte Piet  
+Soort artikel: Journalastiek  
+Door: tobias den Hartog  
+Datum: 16-02-2017  
+Bron: [Kamer wil geen regels voor Zwarte Piet](https://www.ad.nl/binnenland/kamer-wil-geen-regels-voor-zwarte-piet~af2be083/?referrer=https%3A%2F%2Fwww.google.com%2F)  
+  
 > **Samenvatting**
 > De PVV heeft voorgesteld om het uiterlijk van Zwarte Piet vast te stellen in de wet. Dit gaat dus om de originele zwarte piet (zwart, rode lippen, kroeshaar en kledij). De tweede kamer stemt hier echter niet mee in. Zo zegt Ronald van Raak (SP) dat "tradities niet bevroren moeten worden door het vast te leggen in de wet. Discussies over tradities moeten juist gaande blijven. En dan het liefst buiten de tweede kamer".
 > De PVV vind echter dat het kinderfeest juist beschermd moet worden door de politie. Martin Bosma van de PVV benoemt nog even dat er een kleine groep zogenaamde antiracisten campagne voeren om onze cultuur onderuit te halen, te vernachelen. Dit gaat vaak over kleine dingen als negerzoenen, het kruis op de mijter van Sinterklaas, kerststollen en kinderen die op scholen halal moeten eten. 
@@ -195,7 +202,7 @@ Dit is een interessant artikel om te zien welke richting verschillende partijen 
 
 ## Datasets
 
-**Onderzoek: Uiterlijk van Zwarte Piet**  
+### Onderzoek: Uiterlijk van Zwarte Piet  
 Opiniepanel Rapport  
 15 november 2019  
 Auteur: Lisette van Vliet en Jeroen kester  
@@ -212,7 +219,7 @@ Bron: [Uiterlijk van Zwarte Piet](https://eenvandaag.avrotros.nl/fileadmin/user_
 >   
 > Tot slot geeft 45% van alle ondervraagden aan minder zin in het Sinterklaasfeest te hebben door al deze discussies en commotie.  
 
-**Onderzoek: Pietenmonitor 2019**    
+### Onderzoek: Pietenmonitor 2019   
 Door: Labyrinth onderzoek & Advies  
 Datum: 4 december 2019  
 Bron: [Pietenmonitor 2019](https://www.labyrinthonderzoek.nl/actueel/pietenmonit/)  
@@ -231,7 +238,7 @@ Bron: [Pietenmonitor 2019](https://www.labyrinthonderzoek.nl/actueel/pietenmonit
 > Hieronder een afbeelding van het uiterlijk van Pieten bij de intochten door het land.  
 > ![kaart-pieten-Intocht_3](https://user-images.githubusercontent.com/55492381/92760813-53cd6a80-f391-11ea-9c1f-d0342490e55d.png)
 
-**Dataset: Bevolking met niet-westerse migratieachtergrond, 2020**  
+### Dataset: Bevolking met niet-westerse migratieachtergrond, 2020  
 Datum: januari 2020  
 Door: CBS  
 Bron: [Dataset](https://www.cbs.nl/nl-nl/dossier/dossier-asiel-migratie-en-integratie/hoeveel-mensen-met-een-migratieachtergrond-wonen-in-nederland-)  
