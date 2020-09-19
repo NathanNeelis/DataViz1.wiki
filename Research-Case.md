@@ -183,6 +183,23 @@ bron: [Wat maakt Nederland tot Nederland?](https://www.trouw.nl/nieuws/wat-maakt
 >   
 > Als belangrijke tradities voor onze identiteit komen Koningsdag, de Elfstedentocht, oliebollen en de Nederlandse Vlag voor. Sinterklaas staat volgens dit onderzoek op de derde plaats voor het karakteristiekst voor Nederland.  
 
+#### Interne validiteit
+Onderzoek van het Sociaal Cultureel Planbureau (SCP). De resultaten zijn niet publiek gemaakt, althans, ik heb ze niet kunnen vinden, zelfs niet na een goede google sessie. Het onderzoek is gedaan door middel van een enquete. Een groot publiek, circa 5500 mensen. Met zowel open als gesloten vragen.
+
+#### Externe validiteit
+Op basis van de resultaten van deze 5500 mensen wordt er wel gegeneraliseerd over de algemene inwoner van "Nederland". Er wordt echter niet aangegeven of het onderzoek even multicultureel is als onze inwoners tegenwoordig in Nederland zelf.  
+
+#### Bias
+Er wordt geconcludeerd uit de onderzoeksresultaten dat de Nederlandse burger de taal, tradities en vrijheid belangrijk vindt. Blijkbaar is de Nederlandse taal voor ons als burger nog het belangrijkst volgens het onderzoek. Wel is De Hart verast door deze resultaten, _"“Dat is verrassend, want we staan er niet per se om bekend dat we heel zuinig met onze taal om gaan. We doen hier heel veel in het Engels. Denk bijvoorbeeld aan het onderwijs.”_ Aldus De Hart (2019).  
+  
+Het volgende was wat mij betreft een goede bias betreft **"what should we remember"**.
+_"Opvallend is ook dat volgens het onderzoek religie voor veel mensen nauwelijks een rol speelt als het gaat om de identiteit van Nederland. De islam, het boeddhisme en in mindere mate ook het christendom zijn voor de meeste mensen niet typisch Nederlands"_ aldus Vollebregt (2019). Maar vervolgens staat er in een lijst voor minst typerende dingen voor de Nederlander de volgende vijf items volgens Vollebregt:  
+_1. Boeddhisme, 2. Ramadan, 3. Hoofddoek, 4. Suikerfeest, 5. Islam. _  
+Dit vind ik heel apart, want als religie het minst typerend is voor "de Nederlander" waarom staat het dan toch zo hoog op het lijstje van minst typerend? Ik vat deze gegevens eerder op als dat "de Nederlander" juist geen Boeddhist is en juist niet mee doet met Ramadan en het Suikerfeest. "De Nederlander" draagt ook zeker geen hoofddoek.  
+
+#### Conclusie
+Dit artikel geeft de belangrijke waarde weer voor een bepaalde groep Nederlanders. Maar wie deze Nederlanders zijn is niet geheel duidelijk. Uit de resultaten die verder in het artikel worden belicht zou ik zeggen dat dit een groep Nederlanders is zonder migratie achtergrond. Wel is het interessant om te lezen dat het Sinterklaasfeest toch op nummer 3 staat van meest karakteristieke dingen voor "de Nederlander".  
+
 
 ### Artikel: Draagvlak voor traditionele Zwarte Piet loopt terug  
 Soort artikel: Journalastiek  
