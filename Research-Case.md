@@ -192,9 +192,9 @@ Op basis van de resultaten van deze 5500 mensen wordt er wel gegeneraliseerd ove
 #### Bias
 Er wordt geconcludeerd uit de onderzoeksresultaten dat de Nederlandse burger de taal, tradities en vrijheid belangrijk vindt. Blijkbaar is de Nederlandse taal voor ons als burger nog het belangrijkst volgens het onderzoek. Wel is De Hart verast door deze resultaten, _"“Dat is verrassend, want we staan er niet per se om bekend dat we heel zuinig met onze taal om gaan. We doen hier heel veel in het Engels. Denk bijvoorbeeld aan het onderwijs.”_ Aldus De Hart (2019).  
   
-Het volgende was wat mij betreft een goede bias betreft **"what should we remember"**.
+Het volgende was wat mij betreft een goede bias betreft **"what should we remember"**.  
 _"Opvallend is ook dat volgens het onderzoek religie voor veel mensen nauwelijks een rol speelt als het gaat om de identiteit van Nederland. De islam, het boeddhisme en in mindere mate ook het christendom zijn voor de meeste mensen niet typisch Nederlands"_ aldus Vollebregt (2019). Maar vervolgens staat er in een lijst voor minst typerende dingen voor de Nederlander de volgende vijf items volgens Vollebregt:  
-_1. Boeddhisme, 2. Ramadan, 3. Hoofddoek, 4. Suikerfeest, 5. Islam. _  
+_1. Boeddhisme, 2. Ramadan, 3. Hoofddoek, 4. Suikerfeest, 5. Islam._  
 Dit vind ik heel apart, want als religie het minst typerend is voor "de Nederlander" waarom staat het dan toch zo hoog op het lijstje van minst typerend? Ik vat deze gegevens eerder op als dat "de Nederlander" juist geen Boeddhist is en juist niet mee doet met Ramadan en het Suikerfeest. "De Nederlander" draagt ook zeker geen hoofddoek.  
 
 #### Conclusie
