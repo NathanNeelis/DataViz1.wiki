@@ -388,6 +388,20 @@ Bron: [Uiterlijk van Zwarte Piet](https://eenvandaag.avrotros.nl/fileadmin/user_
 >   
 > Tot slot geeft 45% van alle ondervraagden aan minder zin in het Sinterklaasfeest te hebben door al deze discussies en commotie.  
 
+#### Interne validiteit
+Deelnemers onderzoek: 40.315  
+Deelnemers onderzoek Nederlanders met Surinaamse of Antilliaanse afkomst: 750  
+Datum onderzoek: 12-16 november 2018  
+
+#### Externe validiteit
+Twee verschillende resultaten. Algemene deelnemers en deelnemers van Nederlanders met Surinaamse of Antilliaanse afkomst.  
+
+#### Bias
+De enige vorm van bias die ik kan ontdekken zijn dat bepaalde reacties zijn uitgelegd in het onderzoeksrapport. Dit zijn antwoorden geweest op open vragen die op verschillende pagina's zijn uitgelicht. Er staat hier niet bij of dit de algemene mening is van de ondervraagde, maar dat suggereert het wel.  
+
+#### Conclusie
+Dit is een gedegen onderzoek. Er zijn niet veel onderzoeken te vinden over dit onderwerp. Maar wat dit onderzoek heel goed doet is de externe validiteit. Ze scheiden de resultaten van de algemene resultaten en de resultaten van een belangrijke groep die in minderheid is. Ze maker er vervolgens ook percentages van zodat je de resultaten beter kan vergelijken. De reacties die uitgelicht worden hadden van mij niet gehoeven, het beïnvloeden de gedegenheid van het onderzoek in ieder geval niet.  
+
 ### Onderzoek: Pietenmonitor 2019   
 Door: Labyrinth onderzoek & Advies  
 Datum: 4 december 2019  
