@@ -101,6 +101,19 @@ Bron: [Vragen over Zwarte Piet](https://www.meertens.knaw.nl/cms/nl/onderzoek/fa
 > Sinds 2015 is het Sinterklaasfeest ook cultureel erfgoed geworden.  
 > In de geschiedenis van het Sinterklaasfeest komt naar voren dat de eerste afbeelding uit 1850 komt en deze komt voor in het prentenboek van Jan Schenkmans. Voor Schenkmans was de zwarte piet niet zwart van roet, maar zwart van kleur. Dit is een belangrijk punt in de Zwarte Piet controverse en de voorstanders claimen dat de Zwarte Piet zwart is van roet door de schoorsteen. Vandaar ook de hedendaagse roetveegpiet.  
 
+### Interne validiteit
+Dit artikel is zelf een deel van een lopend onderzoek. Er wordt aangegeven dat er geen eenduidige of eenvoudige antwoorden te geven zijn. Wat in dit artikel wordt besproken is gebaseerd op een lopend onderzoek van Meertens Instituut. Er wordt gerefereerd naar de literatuur lijst waar een lijst aan boeken en artikelen staan waar in het artikel naar toe wordt gerefereerd. Dit zijn na een snelle scan degelijke bronnen en niet zo zeer nieuws/journalistieke bronnen. Er is in 2013 onderzoek gedaan of de meerderheid Zwarte Piet wil houden. Later in 2017 is dit onderzoek nogmaals gedaan. Hier zie je duidelijke verschillen. Dit gaat om de grote groep in Nederland. Er blijken echter wel regionale verschillen te zijn, en door deze te benoemen vind ik de interne validiteit goed van dit artikel.   
+
+### Externe validiteit
+De conclusie die wordt getrokken of Zwarte Piet racisme is of niet is tweezijdig. Zo wordt er niet vanuit één bepaalde groep gegeneraliseerd maar vanuit een breder perspectief gekeken hoe de conclusie vraag "Is Zwarte Piet racisme" kan worden beantwoord.  
+
+### Bias
+Er is zorgvuldig naar informatie gezocht en hier wordt dan ook goed naar gerefereerd. Ook omdat dit al een lang lopend onderzoek is die 5 jaar later in 2018 nogmaals is herzien kan ik ook de conclusie trekken dat er geen snelle onderzoeksresultaten zijn gebruikt. Ik vind dit artikel helder en zonder bias geschreven.   
+
+### Conclusie
+Dit artikel is geschreven op basis van bestaande literatuur om antwoord te geven op vragen omtrent de Zwarte Pieten discussie. De conclusies worden getrokken uit cijfers en antwoorden op andere vragen worden bekeken vanuit verschillende perspectieven. Mijn conclusie is dan ook dat dit een betrouwbaar artikel is die waardevolle informatie geeft.  
+
+
 ### Artikel: Sinterklaas en Kerstmis. Verschillen, veranderingen, verklaringen  
 Soort artikel: Wetenschappelijk   
 Door: John Hesloot (1996).  
