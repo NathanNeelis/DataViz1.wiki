@@ -337,7 +337,7 @@ Dit artikel is niet gebaseerd op onderzoek. Het is meer een politieke opinie met
 Martin Bosma heeft het over een kleine groep die onze cultuur willen vernachelen, maar ik trek toch in twijfel of deze groep het ook op deze manier ziet. Ik vermoed dat deze groep juist gebruik maakt van de Nederlandse (multi)cultuur om dingen als de naam van een product te veranderen.
 
 #### Bias
-Ik denk dat de bias in dit artikel voornamelijk zit op "Not enough meaning".  
+Ik denk dat de bias in dit artikel voornamelijk zit op **"Not enough meaning"**.  
 Er wordt namelijk voor je ingevuld dat zwarte piet een discriminerend figuur is:  
 "Na alle discussie rond de al dan niet discriminerende figuur van Zwarte Piet"  
 
