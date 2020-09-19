@@ -45,6 +45,23 @@ Uitgebreide samenvatting: [Hier een lange samenvatting](https://github.com/Natha
 Racisme is: Het geloof iedereen van een ras bepaalde characterestieken, capaciteiten, of kwaliteiten specifiek tot dat ras heeft. Voornamelijk zo dat dit ras hierdoor onderscheiden wordt als minder goed of beter dan andere rassen (Oxford English Dictonary).
 De strijd tegen racisme speelt al heel lang en is sinds de tweede wereld oorlog weer prominent aanwezig in onze Nederlandse samenleving. De grootste trigger in deze strijd is het Sinterklaasfeest met zijn Zwarte Pieten. Ook op internationaal gebied (VN) worden er vraagtekens gezet bij dit feest. In ons land zijn verschillende figuren die het debat leiden tegen het feest omdat naar hun woorden het Sinterklaas feest ons herinnerd aan het koloniaal en slavernij verleden en omdat het gebruikt wordt in racistische leuzen tegen zwarte mensen. Het meest recente voorbeeld van de strijd tegen deze racisme is het #BlackLivesMatter dat al sinds 2015 in Nederland actief is.  
 
+#### Interne validiteit
+In dit wetenschappelijke artikel wordt voornamelijk terug verwezen naar historie en historische evenementen. Uit deze gegevens worden conclusies getrokken die aangeven dat racisme een terug komend probleem in Nederland is. Verder verwijst Nancy naar uitspraken van onderzoekers op dit gebied.
+
+#### Externe validiteit
+_Dit is de absolute trigger, aldus Jouwe (2016) voor het racisme debat. Rutte noemde de helper van Sinterklaas het onlangs 'Het kereltje'._ Maar het artikel gaat zelf verder niet in op de uitspraak van Rutte, maar laat het wel zo lijken alsof Rutte van de 'tegenpartij" (voorstander Zwarte Piet) is. Dit valt ook wel een beetje onder bias.  
+
+#### Bias
+Er zit een grote bias op dit hele artikel. De vrouw die dit zelf schrijft (Nancy Jouwe) is zelf een vrouw met minimaal een getinte huidskleur. In dit artikel wordt haar mening dan ook niet verstopt. _"Mijn voorganger, ook een zwarte vrouw, werd openlijk voor zwarte h**r en zwarte k*t uitgemaakt. De sfeer was grimmig, dankzij een mix van neonazi’s.. "_ Aldus Nancy Jouwe (2016).  
+  
+In dit artikel verwijst Nancy Jouwe naar het volgende:  
+_"De figuur van Zwarte Piet is een uiting van racisme die bestreden moet worden via het onderwijs. De traditie is achterhaald, zegt de VN-werkgroep voor Mensen van Afrikaanse Afkomst in 2014. Een jaar later, in 2015 zegt de VN: Nederland doet te weinig tegen racisme. Deze uitspraak doet de CERD, Comittee on the Elimination of Racial Discrimination, een VN comité dat rassendiscriminatie onderzoekt en bestaat uit zeventien mensenrechtenexperts."_ Dit is één van haar verwijzingen naar uitspraken van onderzoekers. Maar de onderzoeksresultaten worden hier niet in weergeven.  
+Daarbij quote ze zichzelf meerdere keren, dit zorgt er voor dat het bias gehalte nog hoger wordt. 
+
+#### Conclusie
+Een interessant artikel geschreven vanuit een bepaald perspectief. Er wordt duidelijk gemaakt hoe het onderwerp "racisme" zich in Nederland uitbreidt waarin de "Zwarte Piet" een grote rol speelt. Hier worden bronnen en gebeurtenissen bijgehaald dat een goed beeld geeft over politieke standpunten en onze Nederlandse geschiedenis. Wel is het belangrijk om bij dit artikel kritisch te zijn omdat het geschreven is door een vrouw die zelf getint is en blijkbaar een duidelijke mening heeft over bepaalde gebeurtenissen.  
+
+
 ### Artikel: Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Nederland
 Soort artikel: Wetenschappelijk   
 Geschreven door: Eline Mestdagh (2018)  
