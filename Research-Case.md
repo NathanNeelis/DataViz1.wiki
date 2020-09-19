@@ -454,5 +454,16 @@ Om de ruwe data te lezen heb ik naast de visualisatie uit het artikel de data in
 <img width="968" alt="top20_nietWesterseMigranten_staaf" src="https://user-images.githubusercontent.com/55492381/92782028-ed524780-f3a4-11ea-929d-fa7107b7a83b.png">
 <img width="773" alt="top20_nietWesterseMigranten" src="https://user-images.githubusercontent.com/55492381/92782039-efb4a180-f3a4-11ea-832f-562c4567181a.png">
 
+#### Interne validiteit
+Onderzoeker: CBS    
+Het onderzoek laat zien hoeveel mensen met een migratie achtergrond er wonen in Nederland per gemeente op 1 januari 2020.  
 
+#### Externe validiteit
+Er is een verschil gemaakt tussen westerse en niet-westerse mensen met een migratie achtergrond. Ook is het totaal te zien in deze interactie visuele weergave dat een kaart is van Nederland die elke gemeente laat zien. 
+
+#### Bias
+Dit is pure ruwe data dat voor zichzelf moet spreken. Door de externe validiteit te waarborgen kan ik hier verder geen bias in vinden.  
+
+#### Conclusie
+Deze cijfers geven goed aan waar de mensen met een migratie achtergrond wonen. Ik heb zelf gefocust op Mensen met een niet-westerse migratie achtergrond omdat dit meer de doelgroep is die tegen de traditionele Zwarte Piet zijn. Dit concludeer ik zelf uit mijn onderzoek dat in mijn hele GitWiki te lezen is.  
 
