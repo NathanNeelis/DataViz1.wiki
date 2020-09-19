@@ -419,7 +419,25 @@ Bron: [Pietenmonitor 2019](https://www.labyrinthonderzoek.nl/actueel/pietenmonit
 > Naast intochten zijn over deze plaatsen ook (86) winkels bezocht. Zowel grote ketens als AH, Hema en Kruidvat als kleinere winkels. In de dorpen is de aankleding met Pieten meer zichtbaar dan in steden. In dorpen wordt in 77% van de gevallen nog een Zwarte Piet getoond en in steden is dit maar 36%. In winkels in de randstad zijn Zwarte Pieten bijna niet meer zichtbaar. Geen van de bezochte winkels toonde een Zwarte Piet. Buiten de randstad toont 56% van de winkels een piet waarvan 42% zwart.  
 >   
 > Hieronder een afbeelding van het uiterlijk van Pieten bij de intochten door het land.  
-> ![kaart-pieten-Intocht_3](https://user-images.githubusercontent.com/55492381/92760813-53cd6a80-f391-11ea-9c1f-d0342490e55d.png)
+> ![kaart-pieten-Intocht_3](https://user-images.githubusercontent.com/55492381/92760813-53cd6a80-f391-11ea-9c1f-d0342490e55d.png)  
+
+#### Interne validiteit
+Onderzoeker: Labyrinth onderzoek & advies.  
+Onderzoek veld werk: het bezoeken van intochten door het hele land.  
+Doel onderzoek: In kaart brengen hoe groot de daadwerkelijke invloed van de discussie rondom Zwarte Piet op de daadwerkelijke viering van het sinterklaasfeest is.   
+  
+Voor de inventarisatie zijn alle provinciale hoofdsteden, Amsterdam, Rotterdam en Apeldoorn bezocht. Daarnaast is per provincie minstens één kleine stad of een groot dorp onderzocht. De bezochte steden zijn te lezen in tabel 1 in de bron.  
+  
+Naast de intochten zijn verspreid over de genoemde plaatsen 86 winkels bezocht. Hierbij zijn zowel grotere ketens als Albert Heijn, Hema en Kruidvat als kleinere winkels bezocht.  
+
+#### Externe validiteit
+Er wordt zorgvuldig gekeken naar randstad steden, maar daar naast ook kleinere dorpen. Juist om de externe validiteit te waarborgen. Ook bij de bezochte winkels is een goede variatie onderzocht.  
+
+#### Bias
+De visualisatie van de intochten door Nederland heen geeft maar een heel beperkte informatie weer. Ook zijn de symbolen niet altijd even duidelijk. Er is meer informatie beschikbaar en ik trek in twijfel of deze manier van de data te weergeven de juiste is.  
+
+#### Conclusie
+Het onderzoek is valide en interessant om te lezen. Deze resultaten zijn ook goed te combineren met andere onderzoeken. Jammer dat ik hier niet de ruwe data van kan vinden. Verder is de visualisatie die ze zelf gemaakt hebben helaas niet voldoende om alle goede informatie op de juiste manier te weergeven. Hierdoor kan een lezer toch snel een verkeerde inschatting van de data maken en zo een verkeerde conclusie trekken.  
 
 ### Dataset: Bevolking met niet-westerse migratieachtergrond, 2020  
 Datum: januari 2020  
