@@ -163,6 +163,36 @@ Bron: [Voor- en tegenstanders van Zwarte Piet](https://joop.bnnvara.nl/opinies/v
 > In dit artikel schrijft Celal over een interview met zijn kinderen over de zwartepieten discussie. Het komt er in het interview op neer dat ondanks de getinte kleur van de kinderen, ze het zelf stom vinden dat er zoveel discussie gaande is over de Zwarte Piet. Celal concludeert dat de tegenstanders van Zwarte Piet hun kinderen willen beschermen door zo'n 'racistisch' kinderfeest als Sinterklaas te verstoren. Ze zoeken de confrontatie met de politie en reageren agressies en gewelddadig. "Zwarte Piet is een traditie en heeft niets te maken met de specifiek Nederlandse identiteit en cultuur, want ook migrantenkinderen krijgen graag cadeautjes en vinden het Sinterklaasfeest prachtig" aldus Celal (2018).  
 > Tot slot geeft hij aan dat de media, journalisten en groeperingen al naar gelang hun voorkeur de voor- en tegenstanders van Zwarte Piet als helden en slachtoffers zien. Maar er zijn geen slachtoffers en geen helden concludeert Celal. 
 
+**Artikel: Kamer wil geen regels voor Zwarte Piet**
+Door: tobias den Hartog
+Datum: 16-02-2017
+Bron: [Kamer wil geen regels voor Zwarte Piet](https://www.ad.nl/binnenland/kamer-wil-geen-regels-voor-zwarte-piet~af2be083/?referrer=https%3A%2F%2Fwww.google.com%2F)
+
+> **Samenvatting**
+> De PVV heeft voorgesteld om het uiterlijk van Zwarte Piet vast te stellen in de wet. Dit gaat dus om de originele zwarte piet (zwart, rode lippen, kroeshaar en kledij). De tweede kamer stemt hier echter niet mee in. Zo zegt Ronald van Raak (SP) dat "tradities niet bevroren moeten worden door het vast te leggen in de wet. Discussies over tradities moeten juist gaande blijven. En dan het liefst buiten de tweede kamer".
+> De PVV vind echter dat het kinderfeest juist beschermd moet worden door de politie. Martin Bosma van de PVV benoemt nog even dat er een kleine groep zogenaamde antiracisten campagne voeren om onze cultuur onderuit te halen, te vernachelen. Dit gaat vaak over kleine dingen als negerzoenen, het kruis op de mijter van Sinterklaas, kerststollen en kinderen die op scholen halal moeten eten. 
+
+#### Interne Validiteit:
+Dit artikel is niet gebaseerd op onderzoek. Het is meer een politieke opinie met als doel de lezer te informeren over verschillende standpunten van de besproken partijen. Er word zelf ook al in het artikel gesuggereerd dat het draait om stemmen te krijgen. Ik zie dat dit artikel midden in februari 2017 geschreven is, en na een klein onderzoek, kom ik erachter dat de tweede kamerverkiezingen in maart 2017 zijn geweest.
+
+
+#### Externe Validiteit:
+Martin Bosma heeft het over een kleine groep die onze cultuur willen vernachelen, maar ik trek toch in twijfel of deze groep het ook op deze manier ziet. Ik vermoed dat deze groep juist gebruik maakt van de Nederlandse (multi)cultuur om dingen als de naam van een product te veranderen.
+
+#### Bias
+Ik denk dat de bias in dit artikel voornamelijk zit op "Not enough meaning".  
+Er wordt namelijk voor je ingevuld dat zwarte piet een discriminerend figuur is:  
+"Na alle discussie rond de al dan niet discriminerende figuur van Zwarte Piet"  
+
+Daarbij staat in het artikel een grote foto van Geert Wilders terwijl de "zwartepietenwet" een voorstel is van Martin Bosma. En ik vind dat er nu voor je wordt ingevuld dat dit eigenlijk allemaal vanuit Geert Wilders vandaan komt terwijl dat helemaal niet zo hoeft te zijn.   
+  
+Tot slot wordt er ook gebruik gemaakt van stereotyperingen. Zo wordt Martin Bosma de "huisideoloog" van de PVV genoemd en wordt de groep die tegen het racisme strijdt gelabeld als een "kleine groep" die blijkbaar voor alle veranderingen omtrent racisme heeft gezorgd de laatste tijd in Nederland.  
+  
+#### Conclusie
+Dit is een interessant artikel om te zien welke richting verschillende partijen kiezen in de politiek omtrent de zwarte pieten discussie. Je ziet duidelijk dat de PVV een duidelijke richting gekozen heeft en dat de overige partijen er liever afstand van houden.  Maar wel een tegen geluid geven om toch te bekritiseren dat de PVV op deze manier stemmen probeert te werven.  
+
+
+
 ## Datasets
 
 **Onderzoek: Uiterlijk van Zwarte Piet**  
