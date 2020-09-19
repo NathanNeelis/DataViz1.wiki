@@ -126,6 +126,22 @@ Bron: [Sinterklaas en Kerstmis](https://pure.knaw.nl/ws/files/462178/JHSinterkla
 > Idealen van het Sinterklaasfeest  
 > Sinterklaas de goedgeefsheid in persoon. "We zorgen zelf, door elkaar cadeaus te geven, ervoor dat we delen en iets voor elkaar over hebben". Sinterklaas staat voor "onbaatzuchtigheid, aan je medemens denken". Spontaniteit, het onverwachte en verrassende worden daarbij door de ontvangers vooral gewaardeerd. Het bijzondere van Sinterklaas is dat hij "geeft om alle kinderen ongeacht geloof, kleur, sociale achtergrond, lief of stout iedereen krijgt iets.  
 
+#### Interne validiteit
+Onderzoeksresultaten: Op basis van 65 vragen in de Volkskundelijst in 1994 over de viering van sinterklaas en Kerstmis. Er staat niet bij hoeveel mensen de vragenlijst hebben ingevuld.  
+Verder worden er door het artikel heen quotes gemaakt uit de resultaten van de vragenlijst. Een voorbeeld hiervan is: "Iemand schreef ons bijvoorbeeld: 'Ik vind dat tegenwoordig de nadruk wei erg op het kerstfeest komt te liggen. Voordat het 5 december is zijn de etalages al bijna gevuld met kerstattributen'."
+
+#### Externe validiteit
+Er word gegeneraliseerd waarschijnlijk binnen de groep van de ondervraagde. Dat is op te maken uit de volgende tekst: "Opvallend is dat deze ontwikkeling door zeer velen van u wordt betreurd en afgekeurd". Aldus Helsloot (1996).   
+
+#### Bias
+Ik vermoed dat er een te grote hoeveelheid aan informatie is en dat de schrijver John Hesloot er bepaalde onderdelen uitlicht die zijn verhaal ten goede komen. Wel is hij zelf ook kritisch op zijn eigen onderzoeksresultaten, hier een voorbeeld: "'Wij waren als kind blij met een prentenboek, 'n ganzenbord, 'n
+schortje en 'n stukje suikergoed; nu zijn 't computerspelletjes, video's,
+stereo-installaties enz.'. Opvallend is dat deze ontwikkeling door zeer velen van u wordt betreurd en afgekeurd, De ervaringen in de eigen jeugd
+blijken letterlijk maatgevend voor de huidige tijd, Vroeger was het 'vee! en veel soberder en daardoor ook veel gezelliger'."  
+
+#### Conclusie
+Dit artikel is ten eerste al zo oud, dat de onderzoeksresultaten tegenwoordig heel anders zouden zijn als je dezelfde vragen zou stellen. Ook gaat het in 2020 niet meer over of Kerstmis en Sinterklaas botsen maar zoals mijn eigen onderzoek stelt; of Sinterklaas niet teveel met racisme te maken heeft. Verder is het juist wel heel interessant om te lezen hoe dat vroeger was en dat Sinterklaas: "de goed(geefs)heid in persoon is" aldus Hesloot (1996). En dat "Het bijzondere van Sinterklaas is bovendien dat hij 'geeft om alle kinderen ongeacht geloof, kleur, sociale achtergrond- lief of stout. leder krijgt iets'." Aldus Hesloot (1996).    
+
 ### Artikel: Zwarte piet als splijtzwam  
 Soort artikel: Wetenschappelijk  
 Door: Willem van ’t Spijker  
