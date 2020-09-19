@@ -152,7 +152,21 @@ bron: [Zwarte piet als splijtzwam](https://dspace.library.uu.nl/handle/1874/3808
 > **Samenvatting**  
 > In deze scriptie wordt onderzocht of de pro-Piet beweging een populistische grondslag heeft en de anti-Piet beweging een postkoloniale. De conclusie die wordt gemaakt door W. Van 't Spijker (2019) is dat de pro-Piet beweging een overtuigende populistische beweging is. En dat de anti-Piet beweging een postkoloniale grondslag heeft. In de samenkomst van deze twee bewegingen staat er een conflict waarbij door beide partijen naar het verleden verwezen wordt. Beide partijen gebruiken de geschiedenis op zo'n manier dat het de interpretatie van de tegengestelde partij uitsluit. Bij de pro-Piet beweging geven aan dat de traditie van Zwarte Piet een 'invented tradition' is. Een traditie die als heel oud geclaimd wordt, maar al die tijd al aan verandering ondergaan is. De anti-Piet beroepen zich op 'een eeuw Zwarte-Piet-protest' en is op die manier een langere traditie, die goed gedocumenteerd is ook een 'invented tradition' is.  
   
-> W. Van 't Spijker (2019) zegt hierover; "Controverse over iemand Zwarte Piet noemen is niet hetzelfde als protest tegen het uiterlijk van Zwarte Piet, maar wordt door de tegenstanders van Zwarte Piet wel als zodanig naar verwezen".   
+> W. Van 't Spijker (2019) zegt hierover; "Controverse over iemand Zwarte Piet noemen is niet hetzelfde als protest tegen het uiterlijk van Zwarte Piet, maar wordt door de tegenstanders van Zwarte Piet wel als zodanig naar verwezen".  
+
+#### Interne validiteit
+Er is onderzoek gedaan naar de achtergrond van de Zwarte Pieten discussie zodat er context is voor de rest van onderzoek (scriptie). Er is onderzoek gedaan naar de definitie van postkolonialisme en of de anti-piet beweging gezien kan worden als postkolonialisme. Er is onderzoek gedaan naar wat als populisme gezien kan worden en of de pro-piet beweging in het populisme valt. Er is voldoende onderzoek gedaan naar de begrippen van postkolonialisme en populisme om te kunnen concluderen of een van de bewegingen hieronder valt.  
+
+
+#### Externe validiteit
+Er wordt binnen deze twee kampen wel gegeneraliseerd op basis waar deze twee bewegingen uit voortkomen. Er wordt een conclusie gemaakt op basis van gebeurtenissen uit de historie. Persoonlijk denk ik dat je dan de grote lijn te pakken heb, maar ook binnen deze twee groepen zijn veel verschillende meningen en uitingen. Zo zijn de gebeurtenissen in de geschiedenis in de anti-piet beweging voornamelijk de nieuws-waardige momenten.   
+
+
+#### Bias
+Ik denk dat hier een bias in zit met te weinig informatie. Er worden voor de conclusie alleen de grote evenementen geanalyseerd. Dus je zou kunnen concluderen dat er stereotyperingen worden gebruikt. Terwijl de verschillen groter zijn dan alleen de evenementen die voorheen het nieuws hebben gehaald. Om dit bij te staan wil ik zelf alvast refereren naar de dataset van het Opiniepanel rapport van L. Van Vliet & J. Kester (2019).  
+
+#### Conclusie
+De conclusie in dit artikel zijn gebaseerd op feiten van de meest "grote/belangrijke" momenten in de geschiedenis op het gebied van de pieten discussie. Ik denk dat er meer is tot deze groepen dan alleen deze momenten en de meningen van de meest extreme op momenten dat ze een podium krijgen.  
 
   
 ### Artikel: Wat maakt Nederland tot Nederland? Over identiteit blijken we verrassend eensgezind 
