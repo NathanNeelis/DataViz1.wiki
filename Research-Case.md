@@ -74,7 +74,20 @@ Bron: [Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Neder
   
 > De strijd tegen het Sinterklaasfeest.  
 > "Een gebrek aan erkenning voor het Nederlandse slavernijverleden".
-> De conclusie die Mestdagh trekt in de discussie tegen Zwarte Piet is dat het een manifestatie is van wat internationale academici 'erkenningspolitiek' noemen. Hij toont aan hoe Zwarte Piet moet worden bestudeerd in de context van een veel oudere strijd van Afro-Nederlanders. Zij streven naar aanvaarding als evenwaardige Nederlandse Burgers. Belangrijk daarin is dat 'hun' geschiedenis, inclusief het Nederlandse slavernij verleden, als een volwaardig onderdeel van het Nederlandse verleden en heden wordt erkend.
+> De conclusie die Mestdagh trekt in de discussie tegen Zwarte Piet is dat het een manifestatie is van wat internationale academici 'erkenningspolitiek' noemen. Hij toont aan hoe Zwarte Piet moet worden bestudeerd in de context van een veel oudere strijd van Afro-Nederlanders. Zij streven naar aanvaarding als evenwaardige Nederlandse Burgers. Belangrijk daarin is dat 'hun' geschiedenis, inclusief het Nederlandse slavernij verleden, als een volwaardig onderdeel van het Nederlandse verleden en heden wordt erkend.  
+  
+#### Interne validiteit
+Mestdagh heeft voornamelijk veld onderzoek gedaan. Op basis van interviews met activisten en veldwerk bespreekt dit artikel die specifieke invulling van het begrip "erkenning" zoals dit naar voren komt in het huidige activisme. Het veld onderzoek is een "participatief actie-onderzoek". Het veld onderzoek is gedaan in Amsterdam en Rotterdam terwijl ze aangeeft dat het activisme tegen zwarte piet zich niet alleen beperkt tot de randstad. Ze heeft een onderzoek geraadpleegd naar "slavernij-onderzoek van Alex van Stipriaan. Ze geeft ook aan dat haar onderzoek niet tot weinig in gaat op de discussie waarom het debat omtrent "Zwarte Piet is racisme" zo moeilijk verloopt. Het enige minpunt vind ik dat ze niet aangeeft hoeveel participanten hebben deelgenomen aan haar veld onderzoek en welke resultaten ze exact heeft gekregen.
+
+#### Externe validiteit
+De externe validiteit is volgens mij helemaal in check. Ze refereert duidelijk naar de bevolkingsgroepen die ze heeft onderzocht. Bijvoorbeeld de "Zwarte Piet-activisten" 
+
+#### Bias
+Er wordt voornamelijk duidelijk gemaakt van één kant, namelijk de activisten kant, welke moeilijkheden hun ervaren. Maar dat is niet ten nadelen van dit artikel omdat er op een gedege manier over geschreven wordt. Mestdagh doet veldwerk tijdens bijeenkomsten van Kick Out Zwarte Piet in 2015/2016 en refereert in haar artikel terug naar bevinden en quotes. Verder heb ik de verschillende biassen er nog eens op nageslagen uit les (5) en heb ik geen aanleiding gevonden om een verdere bias in twijvel te trekken.
+
+#### Conclusie
+Naar mijn inzien is dit een goed geschreven artikel. Het is geschreven op basis van onderzoek al is een deel van het onderzoek een participatie onderzoek geweest in de gebieden waar de zwarte pieten discussie het meeste speelt. Ook de uitleg van het Sinterklaasfeest en de herkomst van Zwarte Piet zijn opgenomen in de bronnen. 
+
 
 ### Artikel: Vragen over Zwarte Piet
 Soort artikel: Wetenschappelijk   
