@@ -30,7 +30,7 @@ Met het onderwerp "identiteit" ben ik gaan brainstormen om zo een controverse te
 > * NEW ["De Sinterklaastraditie mét Zwarte Piet moet blijven zoals hij is"?](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#onderzoek--de-sinterklaastraditie-m%C3%A9t-zwarte-piet-moet-blijven-zoals-hij-is)
 > * NEW [Nederlanders hechten aan Zwarte Piet, maar meningen verschuiven](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#onderzoek-nederlanders-hechten-aan-zwarte-piet-maar-meningen-verschuiven)  
   
-[**Bronnen**]()  
+[**Bronnen**](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#bronnen)  
 
 ## Aanpassingen feedback Toets 1
 * Extra verdieping mindmap toegevoegd met afbeeldingen
