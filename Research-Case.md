@@ -1,3 +1,9 @@
+## Student
+Naam: Nathan Neelis  
+Klas: id4  
+Versie: 2  
+Vak: Datavisualisatie 1 - Toets 1 & 2  
+
 ### Wat is mijn onderwerp?
 Gekregen onderwerp:  Identiteit  
 Met het onderwerp "identiteit" ben ik gaan brainstormen om zo een controverse te vinden. Ik ben uitgekomen op de Nederlandse identiteit en het sinterklaasfeest. De controverse hierin is uiteraard de Zwarte Pieten discussie. Het lijkt me leuk om aankomende week te gaan onderzoeken welke opinies er zijn over het Sinterklaasfeest en of het nog steeds wel een rol heeft in onze Nederlandse identiteit.  
