@@ -466,3 +466,55 @@ Dit is pure ruwe data dat voor zichzelf moet spreken. Door de externe validiteit
 #### Conclusie
 Deze cijfers geven goed aan waar de mensen met een migratie achtergrond wonen. Ik heb zelf gefocust op Mensen met een niet-westerse migratie achtergrond omdat dit meer de doelgroep is die tegen de traditionele Zwarte Piet zijn. Dit concludeer ik zelf uit mijn onderzoek dat in mijn hele GitWiki te lezen is.  
 
+### Onderzoek:  "De Sinterklaastraditie mét Zwarte Piet moet blijven zoals hij is"?  
+Door: I&O Research   
+Datum: December 2018   
+Bron: [Onderzoek Sinterklaas traditie moet blijven zoals hij is](https://www-statista-com.rps.hva.nl:2443/statistics/977371/opinions-on-keeping-saint-nicholas-traditions-in-the-netherlands/)  
+Zoekgedrag: In de database van Statista heb ik gezocht naar "Zwarte Piet" en naar "Sinterklaas". Bij het zoeken naar Sinterklaas kreeg ik dit resultaat in deze database. Ook heb ik gezocht in de volgende databases: data.amsterdam.nl, data.overheid.nl en het CBS.
+
+> **Samenvatting**  
+> Deze data laat zien in welke mate de deelnemers van het onderzoek het met de stelling "De Sinterklaastraditie mét Zwarte Piet moet blijven zoals hij is?" eens zijn. 
+> In de resultaten zie je dat de meeste deelnemers graag willen dat het Sinterklaasfeest in de traditionele stijl blijft. Wel zie je een verschil in de resultaten van 2016 en van 2018. In 2018 zie je toch dat minder mensen het er volwaardig mee eens zijn en meer mensen er "neutraal" in zitten dan in 2016.  
+  
+<img width="790" alt="Schermafbeelding 2020-09-20 om 12 18 23" src="https://user-images.githubusercontent.com/55492381/93709546-57a27f00-fb3f-11ea-98d8-0ed9a9415a80.png">  
+
+#### Interne validiteit
+Het onderzoek is gedaan met 3145 deelnemers van 18 jaar en ouder.  
+Ook is het onderzoek in twee verschillende jaren afgenomen om zo een goed beeld te tonen van de verschillen.  
+
+#### Externe validiteit
+Ze geven aan dat deze resultaten dezelfde betrouwbaarheid heeft als de populatie's stemgedrag voor de nationale electies in maart 2017. Hieruit krijg ik het idee dat dit een goed beeld geeft over hoe Nederland over dit onderwerp denkt. 
+
+#### Bias
+Ik denk dat de bias "**Not enough meaning**" hier wel toepasselijk is. Er zijn circa 3000 deelnemers, en er wordt ook niet aangegeven uit welke bevolkingsgroepen deze deelnemers bestaan.  
+
+#### Conclusie
+Het zijn interessante gegevens, maar ik denk dat het hier wel noodzaak is om kritisch te oordelen over wie er precies ondervraagd zijn en of we niet een bepaalde groep uitsluiten of in de minderheid aanwezig is. Hier heb ik het gezien de resultaten over de Nederlandse met een Surinaamse of Antilliaanse afkomst.  
+
+
+### Onderzoek: Nederlanders hechten aan Zwarte Piet, maar meningen verschuiven
+Door: I&O Research  
+Datum: 02-12-2018  
+Bron:[Nederlanders hechten aan Zwarte Piet, maar meningen verschuiven](https://www.ioresearch.nl/actueel/nederlanders-hechten-aan-zwarte-piet-maar-meningen-verschuiven/#.XHfw6MBKhhF)  
+Zoekgedrag: Sneeuwbaleffect. Via mijn Statista zoekgedrag kwam ik uiteindelijk ook uit bij dit onderzoek. Zoekterm is geweest: Sinterklaas in deze database.  
+
+> **Samenvatting**  
+> Uit deze onderzoeksresultaten die worden vergeleken met onderzoeksresultaten uit 2016 is te zien dat de meningen van "de Nederlander" aan het verschuiven is. We staan meer open voor een Zwarte Piet in andere vorm dan de traditionele. In 2016 vond nog 80 procent de discussie onterecht terwijl in 2018 dit percentage is gedaald naar 68%. Volgens de statistieken zijn hoger opgeleiden hier bijna geheel verantwoordelijk voor deze verandering. Van hen vindt nu 50% het terecht dat hier een discussie over is terwijl dat in 2016 nog 32% was.  
+>   
+> Wat ook opvallend is, is dat de mening van jongeren sterk veranderd is. Van de 64% die in 2016 nog de Zwarte Piet wilde behouden is dat in 2018 gedaald naar 38%. Ook komt uit deze cijfers weer terug dat mensen die woonachtig zijn in de randstad vaker open staan voor de verandering van Zwarte Piet dan elders in het land.   
+
+<img width="822" alt="Schermafbeelding 2020-09-20 om 13 07 48" src="https://user-images.githubusercontent.com/55492381/93709875-4eff7800-fb42-11ea-9938-c9ea9ed8a168.png">  
+
+#### Interne validiteit
+Dit onderzoek heeft 3145 deelnemers en is gehouden in november 2018.  
+Helaas is de ruwe date niet zelf te downloaden.  
+
+#### Externa validiteit
+Er wordt wel gegeneraliseerd voor verschillende groepen. Maar als ik dit onderzoek mag geloven hebben ze ook verschillende groepen onderzocht. Zoals hoger opgeleiden, jongeren, 65 plussers, woonlocatie van deelnemers en zelfs politieke voorkeur.
+De groep van jongeren is 18-34 jaar.  
+
+#### Bias
+Het is een vrij duidelijk onderzoek, maar toch heb ik enorm het gevoel dat ik informatie mis. Ik zou graag willen weten uit welke percentages verschillende groepen zijn opgebouwd. Maar nee ik zou niet per direct zeggen dat hier een Bias op zit, wel is het goed om kritisch te blijven en te zien dat alle cijfers percentueel zijn ipv aantallen. Dit kan toch een vertekend beeld geven.  
+
+#### Conclusie
+Een interessant en uitgebreid onderzoek. Er zijn veel verschillende groepen onderzocht om zo de externe validiteit te waarborgen. Wel denk ik dat de groep van deelnemers klein is. Ook ben ik erg benieuwd naar hoeveel mensen met een migratie achtergrond hebben deelgenomen in dit onderzoek. Verder komen de resultaten wel overeen met bijna al mijn andere onderzoeken, dat voelt ook vertrouwd.  
