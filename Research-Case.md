@@ -57,7 +57,8 @@ Geschreven door: Nancy Jouwe
 Datum: 02-2016 (PDF meta data)  
 Geraadpleegd op: 10-09-2020  
 Bron: [Gevangen in een paradox: racisme in Nederland](https://www.academia.edu/21447429/Gevangen_in_een_paradox_racisme_in_Nederland)  
-Uitgebreide samenvatting: [Hier een lange samenvatting](https://github.com/NathanNeelis/DataViz2/wiki/Gevangen-in-een-paradox-racisme-in-Nederland---Nancy-Jouwe)
+Uitgebreide samenvatting: [Hier een lange samenvatting](https://github.com/NathanNeelis/DataViz2/wiki/Gevangen-in-een-paradox-racisme-in-Nederland---Nancy-Jouwe)    
+Zoekgedrag: Zoekterm: `Sinterklaas racisme`. Gevonden op Google Scholar. Deze zoekterm ook gezocht op: Google.  
 
 > **Korte samenvatting:**  
 Racisme is: Het geloof iedereen van een ras bepaalde characterestieken, capaciteiten, of kwaliteiten specifiek tot dat ras heeft. Voornamelijk zo dat dit ras hierdoor onderscheiden wordt als minder goed of beter dan andere rassen (Oxford English Dictonary).
@@ -85,6 +86,7 @@ Soort artikel: Wetenschappelijk
 Geschreven door: Eline Mestdagh (2018)  
 Geraadpleegd op: 10-09-2020   
 Bron: [Over Zwarte Piet, erkenning en historisch onrecht in 'postkoloniaal'Nederland](https://www.academia.edu/39774197/Over_Zwarte_Piet_Erkenning_en_Historisch_Onrecht_in_Postkoloniaal_Nederland)    
+Zoekgedrag: Zoekterm: `“Zwarte piet” AND sinterklaas AND indentiteit`, `sinterklaas histories`. Gevonden op Google Scholar. Deze zoektermen ook gezocht op: Google.  
 
 > **Samenvatting:**  
 > Het sinterklaas feest:  
@@ -113,6 +115,7 @@ gepubliceerd op 30-11-2018; herziene versie van een tekst uit 2013
 Geschreven door: Meertens Instituut  
 Geraadpleegd op: 10-09-2020  
 Bron: [Vragen over Zwarte Piet](https://www.meertens.knaw.nl/cms/nl/onderzoek/faq/145825-vragen-over-zwarte-piet)  
+Zoekgedrag: Zoekterm: `Zwarte Piet Research`. Gevonden op Google Scholar. Deze zoektermen ook gezocht op: Google.  
 
 > **Korte Samenvatting**  
 > De kritiek op de figuur van Zwarte Piet bestaat al minstens sinds 1930. In de 21ste eeuw is controverse uitgegroeid tot een landelijke kwestie die het hele jaar door een rol speelt. Met name sinds 2008 zijn de voorstanders van Zwarte Piet zich gaan organiseren. In 2014 werd de Stichting Sint & Pientengilde opgericht, die zich als 'hoeders van het Sinterklaasfeest' bestempelde.  
@@ -136,7 +139,8 @@ Dit artikel is geschreven op basis van bestaande literatuur om antwoord te geven
 Soort artikel: Wetenschappelijk   
 Door: John Hesloot (1996).  
 Geraadpleegd op: 10-09-2020   
-Bron: [Sinterklaas en Kerstmis](https://pure.knaw.nl/ws/files/462178/JHSinterklaasResp20321_001.pdf)  
+Bron: [Sinterklaas en Kerstmis](https://pure.knaw.nl/ws/files/462178/JHSinterklaasResp20321_001.pdf)   
+Zoekgedrag: Zoekterm: `Positief Sinterklaas`. Gevonden op Google Scholar. Deze zoektermen ook gezocht op: Google.   
 
 > **Samenvatting**  
 > In het jaar 1994 is er onderzoek gedaan naar Sinterklaas en kerstmis. Interessant is om te lezen hoe de Nederlanders toen bang waren dat Kerstmis het Sinterklaasfeest begon over te  nemen. Steeds vroeger zijn de kerst spullen al te verkrijgen, zelfs op 5 december liggen de etalages al vol met kerstspullen. Cadeautjes onder de boom... Dat doe je niet, daarmee ondergraaf je een goede Nederlandse Traditie.  
@@ -165,7 +169,8 @@ Soort artikel: Wetenschappelijk
 Door: Willem van ’t Spijker  
 Datum: 29 maart 2019  
 Geraadpleegd op: 10-09-2020  
-bron: [Zwarte piet als splijtzwam](https://dspace.library.uu.nl/handle/1874/380882)  
+bron: [Zwarte piet als splijtzwam](https://dspace.library.uu.nl/handle/1874/380882)   
+Zoekgedrag: Zoekterm: `voorstanders “zwarte piet” argumenten`. Gevonden op Google Scholar. Deze zoektermen ook gezocht op: Google.  
 
 > **Samenvatting**  
 > In deze scriptie wordt onderzocht of de pro-Piet beweging een populistische grondslag heeft en de anti-Piet beweging een postkoloniale. De conclusie die wordt gemaakt door W. Van 't Spijker (2019) is dat de pro-Piet beweging een overtuigende populistische beweging is. En dat de anti-Piet beweging een postkoloniale grondslag heeft. In de samenkomst van deze twee bewegingen staat er een conflict waarbij door beide partijen naar het verleden verwezen wordt. Beide partijen gebruiken de geschiedenis op zo'n manier dat het de interpretatie van de tegengestelde partij uitsluit. Bij de pro-Piet beweging geven aan dat de traditie van Zwarte Piet een 'invented tradition' is. Een traditie die als heel oud geclaimd wordt, maar al die tijd al aan verandering ondergaan is. De anti-Piet beroepen zich op 'een eeuw Zwarte-Piet-protest' en is op die manier een langere traditie, die goed gedocumenteerd is ook een 'invented tradition' is.  
@@ -193,6 +198,7 @@ Door: Barbara Vollebregt
 Datum: 26 juni 2019, 8:13  
 Geraadpleegd op: 06-09-2020  
 bron: [Wat maakt Nederland tot Nederland?](https://www.trouw.nl/nieuws/wat-maakt-nederland-tot-nederland-over-identiteit-blijken-we-verrassend-eensgezind~bae096a49/?referrer=https%3A%2F%2Fwww.google.com%2F)  
+Zoekgedrag: Zoekterm: `Sinterklaas Nederlandse Identiteit`. Gevonden op Google. Deze zoekterm ook gezocht op: Google Scholar.  
 
 > **Samenvatting**  
 > Wat Nederland tot Nederland maakt is de Nederlandse taal, tradities en eigen vrijheid concludeert Barbara uit het onderzoek van het Sociaal Cultureel Planbureau. Helaas zijn deze cijfers nergens terug te vinden, en hierdoor wordt controleren erg lastig.  
@@ -225,6 +231,8 @@ Door: Lisette van Vliet, Gijs Rademaker
 Datum: 22-11-2017  
 Geraadpleegd op: 07-09-2020  
 Bron:[Draagvlak voor traditionele Zwarte Piet loopt terug](https://eenvandaag.avrotros.nl/panels/opiniepanel/alle-uitslagen/item/draagvlak-voor-traditionele-zwarte-piet-loopt-terug/)  
+Zoekgedrag: Zoekterm: `Zwarte piet discriminierend eenvandaag resultaten onderzoek`. Gevonden op Google. Sneeuwbaleffect.    
+
 
 > **Samenvatting:**  
 > Uit een peiling van ruim 38.000 mensen concludeert Gijs Rademaker: "Je kunt duidelijk spreken van een trend. In de afgelopen vijf jaar is het draagvlak voor de traditionele Zwarte Piet afgebrokkeld met 20 procent.'   
@@ -254,7 +262,8 @@ Soort artikel: Journalastiek
 Door:Nederland Wordt Beter  
 Datum: 05 2015  
 Geraadpleegd op: 10-09-2020  
-Bron: [De meest gebruikte argumenten](https://nederlandwordtbeter.nl/wp-content/uploads/2015/05/De-meest-gebruikte-argumenten-voor-Zwarte-Piet.pdf)
+Bron: [De meest gebruikte argumenten](https://nederlandwordtbeter.nl/wp-content/uploads/2015/05/De-meest-gebruikte-argumenten-voor-Zwarte-Piet.pdf)  
+Zoekgedrag: Zoekterm: `voorstanders EN sinterklaas`. Gevonden op Google. Deze zoekterm ook gezocht op: Google Scholar.  
 
 > **Samenvatting:**  
 > Dit artikel is geschreven door iemand die tegen de Zwarte Piet is. Hierdoor is het interessant om te lezen, welke argumenten de schrijver vind dat de mensen gebruiken die voor Zwarte Piet zijn. Elk argument wordt afgebrand in een uitleg.  
@@ -290,7 +299,8 @@ Normaal gesproken zijn dit niet de meest informatieve artikelen. Er is geen onde
 Soort artikel: Journalastiek  
 Door: Jeroen Kester  
 Datum: 16-11-2018  
-Bron: [Waarom velen Piet juist zwart willen houden](https://eenvandaag.avrotros.nl/panels/opiniepanel/alle-uitslagen/item/waarom-velen-piet-juist-zwart-willen-houden/)  
+Bron: [Waarom velen Piet juist zwart willen houden](https://eenvandaag.avrotros.nl/panels/opiniepanel/alle-uitslagen/item/waarom-velen-piet-juist-zwart-willen-houden/)   
+Zoekgedrag: Zoekterm: `voorstanders “zwarte piet” argumenten`. Gevonden op Google. Deze zoekterm ook gezocht op: Google Scholar.   
 
 > **Samenvatting:**  
 > Twee op de drie mensen wil Zwarte Piet houden. Blijkt uit onderzoek van EenVandaag.
@@ -317,7 +327,8 @@ Dit artikel geeft naar mijn inzien een juiste representatie van de resultaten. H
 Soort artikel: Journalastiek  
 Door: Celal Altuntas  
 Datum: 23 oktober 2018  
-Bron: [Voor- en tegenstanders van Zwarte Piet](https://joop.bnnvara.nl/opinies/voor-en-tegenstanders-van-zwarte-piet-zijn-beide-racistisch-en-discriminerend-bezig)  
+Bron: [Voor- en tegenstanders van Zwarte Piet](https://joop.bnnvara.nl/opinies/voor-en-tegenstanders-van-zwarte-piet-zijn-beide-racistisch-en-discriminerend-bezig)   
+Zoekgedrag: Zoekterm: `voor en tegenstanders zwarte piet`. Gevonden op Google.    
 
 > **Samenvatting:**   
 > In dit artikel schrijft Celal over een interview met zijn kinderen over de zwartepieten discussie. Het komt er in het interview op neer dat ondanks de getinte kleur van de kinderen, ze het zelf stom vinden dat er zoveel discussie gaande is over de Zwarte Piet. Celal concludeert dat de tegenstanders van Zwarte Piet hun kinderen willen beschermen door zo'n 'racistisch' kinderfeest als Sinterklaas te verstoren. Ze zoeken de confrontatie met de politie en reageren agressies en gewelddadig. "Zwarte Piet is een traditie en heeft niets te maken met de specifiek Nederlandse identiteit en cultuur, want ook migrantenkinderen krijgen graag cadeautjes en vinden het Sinterklaasfeest prachtig" aldus Celal (2018).  
@@ -342,6 +353,7 @@ Soort artikel: Journalastiek
 Door: tobias den Hartog  
 Datum: 16-02-2017  
 Bron: [Kamer wil geen regels voor Zwarte Piet](https://www.ad.nl/binnenland/kamer-wil-geen-regels-voor-zwarte-piet~af2be083/?referrer=https%3A%2F%2Fwww.google.com%2F)  
+Zoekgedrag: Zoekterm: `"Zwarte Piet" AND Wilders`. Gevonden op Google. Sneeuwbaleffect.      
   
 > **Samenvatting**
 > De PVV heeft voorgesteld om het uiterlijk van Zwarte Piet vast te stellen in de wet. Dit gaat dus om de originele zwarte piet (zwart, rode lippen, kroeshaar en kledij). De tweede kamer stemt hier echter niet mee in. Zo zegt Ronald van Raak (SP) dat "tradities niet bevroren moeten worden door het vast te leggen in de wet. Discussies over tradities moeten juist gaande blijven. En dan het liefst buiten de tweede kamer".
@@ -375,6 +387,7 @@ Opiniepanel Rapport
 15 november 2019  
 Auteur: Lisette van Vliet en Jeroen kester  
 Bron: [Uiterlijk van Zwarte Piet](https://eenvandaag.avrotros.nl/fileadmin/user_upload/PDF/Rapportage_zwarte_piet_def.pdf)  
+Zoekgedrag: Zoekterm: `Zwarte piet cijfers`. Gevonden op google. Ook gezocht in de volgende databanken: data.amsterdam.nl, data.overheid.nl en het CBS.  
 
 > **Samenvatting**  
 > Uit dit onderzoek lees ik dat voor alle deelnemers van het onderzoek (40.000 deelnemers) bijna een vijfde (17%) Zwarte Piet als racistisch ziet. Maar van de 780 ondervraagde Nederlands met Antilliaanse en Surinaamse afkomst ervaart bijna driekwart (73%) Zwarte Piet wel als racistisch.   
@@ -405,6 +418,7 @@ Dit is een gedegen onderzoek. Er zijn niet veel onderzoeken te vinden over dit o
 Door: Labyrinth onderzoek & Advies  
 Datum: 4 december 2019  
 Bron: [Pietenmonitor 2019](https://www.labyrinthonderzoek.nl/actueel/pietenmonit/)  
+Zoekgedrag: Zoekterm: `amsterdam onderzoek zwarte piet`. Gevonden op google. Sneeuwbal effect. Ook gezocht in de volgende databanken: data.amsterdam.nl, data.overheid.nl.  
 
 > **Samenvatting:**  
 > Bij intochten en winkels in de Randstad is de traditionele Zwarte Piet op grote schaal ingeruild voor roetveeg- en andere Pieten. Buiten de randstad is slechts zeer sporadisch een verandering in de viering waar te nemen.  
@@ -442,6 +456,7 @@ Het onderzoek is valide en interessant om te lezen. Deze resultaten zijn ook goe
 Datum: januari 2020  
 Door: CBS  
 Bron: [Dataset](https://www.cbs.nl/nl-nl/dossier/dossier-asiel-migratie-en-integratie/hoeveel-mensen-met-een-migratieachtergrond-wonen-in-nederland-)  
+Zoekgedrag: Zoekterm: `data getinte mensen in Nederland`. Gevonden in google afbeeldingen. Via de afbeeldingen van visualisaties van cijfers terecht gekomen in de CBS databank waar ik mijn data gevonden heb. Ook gezocht op Google.   
 
 > **Samenvatting:**  
 > Uit deze data is te lezen in welke regio er hoeveel mensen met een niet-westerse migratieachtergrond wonen in 2020. Dit is interessant omdat ik nu de data kan vergelijken met de data van de pietenmonitor 2019. Helaas kan ik hier de ruwe data niet van vinden maar via de data visualisatie kan je toch al een hoop aflezen.  
@@ -470,7 +485,7 @@ Deze cijfers geven goed aan waar de mensen met een migratie achtergrond wonen. I
 Door: I&O Research   
 Datum: December 2018   
 Bron: [Onderzoek Sinterklaas traditie moet blijven zoals hij is](https://www-statista-com.rps.hva.nl:2443/statistics/977371/opinions-on-keeping-saint-nicholas-traditions-in-the-netherlands/)  
-Zoekgedrag: In de database van Statista heb ik gezocht naar "Zwarte Piet" en naar "Sinterklaas". Bij het zoeken naar Sinterklaas kreeg ik dit resultaat in deze database. Ook heb ik gezocht in de volgende databases: data.amsterdam.nl, data.overheid.nl en het CBS.
+Zoekgedrag: Zoekterm: `"Zwarte Piet"`,`"Sinterklaas"`. Gevonden in Statista database. Ook heb ik gezocht in de volgende databases: data.amsterdam.nl, data.overheid.nl, sience direct en het CBS. Verder heb ik deze zoektermen letterlijk in elke zoekdatabase gebruikt zoals google, google scholar, en Nexis Uni.   
 
 > **Samenvatting**  
 > Deze data laat zien in welke mate de deelnemers van het onderzoek het met de stelling "De Sinterklaastraditie mét Zwarte Piet moet blijven zoals hij is?" eens zijn. 
@@ -496,7 +511,7 @@ Het zijn interessante gegevens, maar ik denk dat het hier wel noodzaak is om kri
 Door: I&O Research  
 Datum: 02-12-2018  
 Bron:[Nederlanders hechten aan Zwarte Piet, maar meningen verschuiven](https://www.ioresearch.nl/actueel/nederlanders-hechten-aan-zwarte-piet-maar-meningen-verschuiven/#.XHfw6MBKhhF)  
-Zoekgedrag: Sneeuwbaleffect. Via mijn Statista zoekgedrag kwam ik uiteindelijk ook uit bij dit onderzoek. Zoekterm is geweest: Sinterklaas in deze database.  
+Zoekgedrag: Sneeuwbaleffect. Via mijn Statista zoekgedrag kwam ik uiteindelijk ook uit bij dit onderzoek. Zoekterm is geweest: `Sinterklaas` in deze database.  
 
 > **Samenvatting**  
 > Uit deze onderzoeksresultaten die worden vergeleken met onderzoeksresultaten uit 2016 is te zien dat de meningen van "de Nederlander" aan het verschuiven is. We staan meer open voor een Zwarte Piet in andere vorm dan de traditionele. In 2016 vond nog 80 procent de discussie onterecht terwijl in 2018 dit percentage is gedaald naar 68%. Volgens de statistieken zijn hoger opgeleiden hier bijna geheel verantwoordelijk voor deze verandering. Van hen vindt nu 50% het terecht dat hier een discussie over is terwijl dat in 2016 nog 32% was.  
