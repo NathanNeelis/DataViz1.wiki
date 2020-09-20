@@ -3,7 +3,7 @@ Gekregen onderwerp:  Identiteit
 Met het onderwerp "identiteit" ben ik gaan brainstormen om zo een controverse te vinden. Ik ben uitgekomen op de Nederlandse identiteit en het sinterklaasfeest. De controverse hierin is uiteraard de Zwarte Pieten discussie. Het lijkt me leuk om aankomende week te gaan onderzoeken welke opinies er zijn over het Sinterklaasfeest en of het nog steeds wel een rol heeft in onze Nederlandse identiteit.  
 
 ## Inhoudsopgave
-[**Aanpassingen Feedback**]()  
+[**Aanpassingen Feedback**](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case/_edit#aanpassingen-feedback-toets-1)  
 [**Mindmap**](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#mindmap)  
 [**Onderzoeksvragen**](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#Onderzoeksvragen)  
 [**Zoektermen**](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#Zoektermen)  
@@ -26,8 +26,18 @@ Met het onderwerp "identiteit" ben ik gaan brainstormen om zo een controverse te
 [**Datasets**](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#datasets)  
 > * [Uiterlijk van Zwarte Piet](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#onderzoek-uiterlijk-van-zwarte-piet)
 > * [Pietenmonitor 2019](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#onderzoek-pietenmonitor-2019)
-> * [Bevolking met niet-westerse migratieachtergrond, 2020](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#dataset-bevolking-met-niet-westerse-migratieachtergrond-2020)   
+> * [Bevolking met niet-westerse migratieachtergrond, 2020](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#dataset-bevolking-met-niet-westerse-migratieachtergrond-2020)  
+> * NEW ["De Sinterklaastraditie mét Zwarte Piet moet blijven zoals hij is"?](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#onderzoek--de-sinterklaastraditie-m%C3%A9t-zwarte-piet-moet-blijven-zoals-hij-is)
+> * NEW [Nederlanders hechten aan Zwarte Piet, maar meningen verschuiven](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#onderzoek-nederlanders-hechten-aan-zwarte-piet-maar-meningen-verschuiven)  
+  
 [**Bronnen**]()  
+
+## Aanpassingen feedback Toets 1
+* Extra verdieping mindmap toegevoegd met afbeeldingen
+* Meer verduidelijking hoe ik mijn nummerieke data heb gevonden door bij elke dataset te schrijven met welke zoekterm ik ze in welke database gevonden heb.
+* Meer verduidelijking hoe ik mijn tekstuele data heb gevonden door bij elke dataset te schrijven met welke zoekterm ik ze in welke database gevonden heb.
+* Linken naar bronnen aangepast naar werkende links. Er gebeurde iets raars met de URL van bepaalde bronnen uit Google Scholar. Maar dat is nu opgelost.
+
 
 ## MindMap  
 [Link naar het Miroboard](https://miro.com/app/board/o9J_km4L6-I=/) met de mindmap.  
