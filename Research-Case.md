@@ -31,7 +31,10 @@ Met het onderwerp "identiteit" ben ik gaan brainstormen om zo een controverse te
 
 ## MindMap  
 [Link naar het Miroboard](https://miro.com/app/board/o9J_km4L6-I=/) met de mindmap.  
-![Klas 34 – team K – Datavis V2](https://user-images.githubusercontent.com/55492381/92762334-c5f27f00-f392-11ea-8ccf-8e1e9af1e8a3.jpg)
+![Klas 34 – team K – Datavis V2](https://user-images.githubusercontent.com/55492381/92762334-c5f27f00-f392-11ea-8ccf-8e1e9af1e8a3.jpg)  
+Hieronder de verdieping in het sinterklaas onderwerp in de vorm van een mindmap. Deze staat in dezelfde Miro link als de andere mindmap.   
+![mindmap-verdieping](https://user-images.githubusercontent.com/55492381/93711059-55deb880-fb4b-11ea-99cc-6c7450e86c00.jpg)
+
 
 ## Onderzoeksvragen
 
