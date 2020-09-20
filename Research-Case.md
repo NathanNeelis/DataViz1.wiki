@@ -546,3 +546,34 @@ Het is een vrij duidelijk onderzoek, maar toch heb ik enorm het gevoel dat ik in
 
 #### Conclusie
 Een interessant en uitgebreid onderzoek. Er zijn veel verschillende groepen onderzocht om zo de externe validiteit te waarborgen. Wel denk ik dat de groep van deelnemers klein is. Ook ben ik erg benieuwd naar hoeveel mensen met een migratie achtergrond hebben deelgenomen in dit onderzoek. Verder komen de resultaten wel overeen met bijna al mijn andere onderzoeken, dat voelt ook vertrouwd.  
+
+## Bronnen
+### Bronnen afbeeldingen mindmap:
+* Wilders, G. (2020, 5 juni). Zwarte Piet Matters [Illustratie]. https://twitter.com/geertwilderspvv/status/1268944236818415617  
+* TOLERANTIE! RADICALEN VERSTIEREN KINDERFEEST: ‘SINTERKLAAS BESTAAT NIET. (z.d.). [Foto]. https://eunmask.wordpress.com/2014/11/15/tolerantie-radicalen-verstieren-kinderfeest-sinterklaas-bestaat-niet/  
+* Rooster, T. (2018, 19 november). Anti pieten laten kinderen huilen [Screenshot van video]. https://www.youtube.com/watch?v=vrSaCmBGOFQ
+* ANP. (2017, 5 oktober). Een gekleurde piet? Die zien we bij de Nijmeegse intocht niet [Foto]. https://indebuurt.nl/nijmegen/nieuws/gekleurde-piet-nijmegen~11448/
+* Zwarte piet breekt ketenen. (z.d.). [Illustratie]. https://www.utrechtindialoog.nl/wp-content/uploads/2016/09/zwarte-piet-breekt-ketenen.jpg
+* EenVandaag. (2018, 16 november). Zwarte Piet is racisme [Fotro]. https://eenvandaag.avrotros.nl/panels/opiniepanel/alle-uitslagen/item/dit-is-waarom-antillianen-en-surinamers-zwarte-piet-racistisch-vinden/
+
+
+
+### Bronnen artikelen
+* Jouwe, N. (2016, februari). Gevangen in een paradox: racisme in Nederland. academia. https://www.academia.edu/21447429/Gevangen_in_een_paradox_racisme_in_Nederland
+* Mestdagh, E. (2018). Over Zwarte Piet, Erkenning en Historisch Onrecht in “Postkoloniaal” Nederland. academia. https://www.academia.edu/39774197/Over_Zwarte_Piet_Erkenning_en_Historisch_Onrecht_in_Postkoloniaal_Nederland
+* Jansen, M. (2018, 30 november). Vragen over Zwarte Piet. meertens instituut. https://www.meertens.knaw.nl/cms/nl/onderzoek/faq/145825-vragen-over-zwarte-piet
+* Hesloot, J. (1996). Sinterklaas en Kerstmis. pure.knaw.nl. https://pure.knaw.nl/ws/files/462178/JHSinterklaasResp20321_001.pdf
+* Jacobs, E. (2019, 26 juni). Zwarte Piet als Splijtzwam. dspace.library. https://dspace.library.uu.nl/handle/1874/380882
+* Vollebregt, B. (2019, 26 juni). Wat maakt Nederland tot Nederland? Over identiteit blijken we verrassend eensgezind. Trouw. https://www.trouw.nl/nieuws/wat-maakt-nederland-tot-nederland-over-identiteit-blijken-we-verrassend-eensgezind~bae096a49/?referrer=https%3A%2F%2Fwww.google.com%2F
+* EenVandaag. (2018a, juli 3). Draagvlak voor traditionele Zwarte Piet loopt terug. https://eenvandaag.avrotros.nl/panels/opiniepanel/alle-uitslagen/item/draagvlak-voor-traditionele-zwarte-piet-loopt-terug/
+* Nederland Wordt Beter. (2015, mei). De meest gebruikte argumenten voor Zwarte Piet. nederlandwordtbeter.nl. https://nederlandwordtbeter.nl/wp-content/uploads/2015/05/De-meest-gebruikte-argumenten-voor-Zwarte-Piet.pdf
+* EenVandaag. (2018c, november 26). Waarom velen Piet juist zwart willen houden. https://eenvandaag.avrotros.nl/panels/opiniepanel/alle-uitslagen/item/waarom-velen-piet-juist-zwart-willen-houden/
+* C. (2018, 23 oktober). Voor- en tegenstanders van Zwarte Piet zijn beide racistisch en discriminerend bezig. Joop. https://joop.bnnvara.nl/opinies/voor-en-tegenstanders-van-zwarte-piet-zijn-beide-racistisch-en-discriminerend-bezig
+* Den Hartog, T. (2017, 16 februari). Kamer wil geen regels voor Zwarte Piet. ad. https://www.ad.nl/binnenland/kamer-wil-geen-regels-voor-zwarte-piet~af2be083/?referrer=https%3A%2F%2Fwww.google.com%2F
+* EenVandaag. (2018b, november 15). Onderzoek: Uiterlijk van Zwarte Piet [Dataset]. Eenvandaag. https://eenvandaag.avrotros.nl/fileadmin/user_upload/PDF/Rapportage_zwarte_piet_def.pdf
+* labyrinth. (2019, 6 december). Uitkomsten ‘Pietenmonitor 2019’ [Dataset]. labyrinth. https://www.labyrinthonderzoek.nl/actueel/pietenmonit/
+* Centraal Bureau voor de Statistiek. (2020, 20 april). Hoeveel mensen met een migratieachtergrond wonen in Nederland? [Dataset]. https://www.cbs.nl/nl-nl/dossier/dossier-asiel-migratie-en-integratie/hoeveel-mensen-met-een-migratieachtergrond-wonen-in-nederland-
+* I&O Research. (2018). The Sinterklaas tradition with Zwarte Piet should remain as it is? [To what extent do you agree with the statement: “The Sinterklaas (Saint Nicholas) tradition with Zwarte Piet (Black Pete) should remain as it is”?*]. Statista. https://www-statista-com.rps.hva.nl:2443/statistics/977371/opinions-on-keeping-saint-nicholas-traditions-in-the-netherlands/
+* I&O Research. (2018a). Nederlanders hechten aan Zwarte Piet, maar meningen verschuiven [Dataset]. I&O Research. https://www.ioresearch.nl/actueel/nederlanders-hechten-aan-zwarte-piet-maar-meningen-verschuiven/#.XHfw6MBKhhF
+
+
