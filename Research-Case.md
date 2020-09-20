@@ -9,7 +9,7 @@ Gekregen onderwerp:  Identiteit
 Met het onderwerp "identiteit" ben ik gaan brainstormen om zo een controverse te vinden. Ik ben uitgekomen op de Nederlandse identiteit en het sinterklaasfeest. De controverse hierin is uiteraard de Zwarte Pieten discussie. Het lijkt me leuk om aankomende week te gaan onderzoeken welke opinies er zijn over het Sinterklaasfeest en of het nog steeds wel een rol heeft in onze Nederlandse identiteit.  
 
 ## Inhoudsopgave
-[**Aanpassingen Feedback**](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case/_edit#aanpassingen-feedback-toets-1)  
+[**Aanpassingen Feedback**](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#aanpassingen-feedback-toets-1)  
 [**Mindmap**](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#mindmap)  
 [**Onderzoeksvragen**](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#Onderzoeksvragen)  
 [**Zoektermen**](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#Zoektermen)  
