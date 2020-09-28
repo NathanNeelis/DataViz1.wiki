@@ -36,8 +36,8 @@ Met het onderwerp "identiteit" ben ik gaan brainstormen om zo een controverse te
 > * NEW ["De Sinterklaastraditie mét Zwarte Piet moet blijven zoals hij is"?](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#onderzoek--de-sinterklaastraditie-m%C3%A9t-zwarte-piet-moet-blijven-zoals-hij-is)
 > * NEW [Nederlanders hechten aan Zwarte Piet, maar meningen verschuiven](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#onderzoek-nederlanders-hechten-aan-zwarte-piet-maar-meningen-verschuiven)  
   
-[**Zoekcriteria tegengestelde bronnen**]()  
-[**Conclusie**]()  
+[**Zoekcriteria tegengestelde bronnen**](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case/_edit#zoekcriteria-tegengestelde-bronnen)  
+[**Conclusie**](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case/_edit#overkoepelende-conclusie)  
 [**Bronnen**](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#bronnen)  
 
 ## Aanpassingen feedback 
@@ -559,6 +559,36 @@ Het is een vrij duidelijk onderzoek, maar toch heb ik enorm het gevoel dat ik in
 
 #### Conclusie
 Een interessant en uitgebreid onderzoek. Er zijn veel verschillende groepen onderzocht om zo de externe validiteit te waarborgen. Wel denk ik dat de groep van deelnemers klein is. Ook ben ik erg benieuwd naar hoeveel mensen met een migratie achtergrond hebben deelgenomen in dit onderzoek. Verder komen de resultaten wel overeen met bijna al mijn andere onderzoeken, dat voelt ook vertrouwd.  
+
+## Zoekcriteria tegengestelde bronnen
+Ik heb veel algemene informatie over de Zwarte Pieten discussie, maar ik wil graag nog een verdieping vinden met de argumenten voor de Zwarte Piet. Ik kreeg een tip van een studiegenoot om eens te zoeken op mijn onderwerp in combinatie met bijv. Wilders. Dit leek mij een goed idee en zo ben ik op zoek gegaan naar argumenten voor de Zwarte Piet vanuit het oogpunt van de politiek. Verder ben ik nog wat meer in de data gaan duiken omdat ik zelf vond dat ik nog wat harde data miste om mijn in plaats van veel opinies ook eens te zien wat het volk zelf vind. Zo heb ik eens goed in de database van Statista gezocht en kwam ik een aantal interessante datasets tegen die ik voorheen niet gevonden had omdat ik nog niet wist van de HvA gratis toegang tot deze database. 
+
+## Overkoepelende conclusie
+### Inhoudelijk
+Ik ben opzoek gegaan naar wat het Sinterklaasfeest precies is om de context duidelijk te hebben. Tijdens het Sinterklaasfeest reist Sint Nikolaas per stoomboot naar de Lage Landen om de kinderen die zich goed hebben gedragen te belonen met cadeaus en snoepgoed. Hierbij krijgt hij hulp van zijn knechten de Zwarte Pieten.  
+  
+Er is veel discussie gaande of deze manier van het vieren van Sinterklaas teveel lijkt op het koloniaal slaven verleden van onze Nederlandse geschiedenis. En dit is precies waar de controverse over gaat. Waarom vieren wij eigenlijk dit feest nog op deze manier als er ook een groep is die zich hierdoor gediscrimineerd voelt?  
+  
+Door deze vraag te stellen kan ik concluderen dat er voor- en tegenstanders zijn. Beide groepen reageren heftig op elkaar om te zorgen dat het Sinterklaasfeest wel of niet wordt aangepast. Maar er valt ook te concluderen dat er een derde groep is, dit zijn niet zo zeer voor of tegenstanders, maar Nederlanders (ook met migratie achtergrond) die deze hele discussie zat zijn.   
+  
+De voorstanders van Zwarte Piet zijn Nederlanders die een populistische politieke voorkeur hebben. Deze conclusie wordt gemaakt door W. Van 't Spijker (2019). Ook kan je uit de cijfers halen dat de meerderheid Nederlanders zijn zonder migratie achtergrond. Dit is te zien in de uitslagen van het Opiniepanel rapport van eind 2019. De meerderheid van 80% vind dat Zwarte Piet niet racistisch is. Terwijl als je naar de cijfers kijkt van Nederlanders van Antilliaanse of Surinaamse afkomst vind 73% WEL dat Zwarte Piet racistisch is.  
+  
+De tegenstanders zijn voornamelijk Nederlanders met een migratie achtergrond. Dit is zoals hierboven op te maken uit de cijfers uit het Opiniepanel van 2019, waar dit jaar nu 780 Nederlanders van Antilliaanse of Surinaamse afkomst deelgenomen hebben. De voorgaande jaren was deze groep nog slechter vertegenwoordigd tot enkel een paar honderd, aldus Gijs Rademaker (2017).   
+  
+Met deze informatie ben ik gaan zoeken naar data, en kan ik nu concluderen dat het aantal Nederlanders met een migratie achtergrond wel degelijk een groot effect heeft op het vieren van het Sinterklaasfeest. In de [Pietenmonitor](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#onderzoek-pietenmonitor-2019) is te zien dat voornamelijk in de randstad de Zwarte Piet het meest is veranderd naar roetveeg, wit of gekleurde pieten.
+In de dataset over niet-westerse bevolking met een migratieachtergrond in Nederland is te zien dat op deze plekken ook de meeste mensen met een niet-westerse migratieachtergrond wonen.   
+  
+En tot slot wil ik afsluiten met de vraag: is het Sinterklaasfeest racistisch of is het belangrijk voor de Nederlandse identiteit? En de conclusie die ik met dit onderzoek kan trekken is dat het Sinterklaasfeest inderdaad van belang is voor de Nederlandse identiteit. Veel Nederlanders geven aan deze traditie als groot onderdeel te zien van onze Nederlandse identiteit aldus B. Vollebregt (2019). Maar dat het onderdeel is van onze Nederlandse Identiteit wil niet zeggen dat het geen racisme is. En hier wil ik nog even iets dieper op in gaan. Het deelnemen aan het Sinterklaasfeest, inclusief de Zwarte Piet maakt iemand geen racist. Wel begrijp ik de link naar ons koloniaal verleden waarnaar de anti-piet beweging naar refereert. Reden genoeg op de Zwarte Piet aan te passen? Die opinie laat ik over aan een ieder die hier zijn zegje over wilt doen.  
+
+
+### Kritisch kijken naar mijn onderzoek
+Het is interessant om te lezen dat als je zoekt in journalistieke artikelen dat je veel geluid krijgt waarom we de Zwarte Piet wel of niet zouden moeten veranderen. En hierbij refereren ze veelal naar de Opiniepanels van EenVandaag. Die, door de jaren heen interessante data laat zien. Maar je ziet toch dat elk jaar de gemiddelde mening wel aan het veranderen is. Vermoedelijk ook omdat er steeds meer mensen met een migratieachtergrond deelnemen aan deze peilingen.   
+  
+Ik ben ook van mening dat er sprake is van gekleurde berichtgeving. Ze verwijzen namelijk allemaal naar de onderzoeken die gedaan zijn. Sommige uitslagen van deze onderzoeken zijn helemaal niet te vinden, en andere geven toch veelal hetzelfde beeld aan. Tot je uitkomt bij de Opiniepeiling van EenVandaag (2019). Die geeft namelijk twee kanten van het verhaal weer, en dat zijn de cijfers waar veel media mee verder gaan. De media heeft het voornamelijk over de 80% die vind Zwarte Piet niet racistisch. En dat klopt in het grote geheel van de peiling wel, maar als je dan naar de ondervertegenwoordigde groep kijkt van mensen met een migratie achtergrond waarvan 73% wel vindt dat de Zwarte Piet racistisch is. Hierdoor kan ik concluderen dat er toch wel sprake is van gekleurde berichtgeving.  
+  
+Er wordt dus veel dezelfde data getoond, en dat is een probleem. Want deze data is niet helemaal valide.  
+
+
 
 ## Bronnen
 ### Bronnen afbeeldingen mindmap:
