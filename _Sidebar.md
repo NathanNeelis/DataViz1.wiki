@@ -1,10 +1,14 @@
 ## Dataviz 1
 
 ### [:man_scientist:  Research Case](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case) 
-
+ 
+> [:speech_balloon: Aanpassingen Feedback](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#aanpassingen-feedback-toets-1)  
 > [:exploding_head: Mindmap](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#mindmap)  
 > [:question: Onderzoeksvragen](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#Onderzoeksvragen)  
 > [:mag: Zoektermen](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#Zoektermen)  
-> [:microscope: Wetenschappelijke artikelen](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#artikelen)  
-> [:microphone: Journalastieke artikelen](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#artikel-wat-maakt-nederland-tot-nederland-over-identiteit-blijken-we-verrassend-eensgezind)  
+> [:microscope: Wetenschappelijke artikelen](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#artikel-gevangen-in-een-paradox-racisme-in-nederland)   
+> [:microphone: Journalastieke artikelen](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#artikel-wat-maakt-nederland-tot-nederland-over-identiteit-blijken-we-verrassend-eensgezind)   
 > [:globe_with_meridians: Datasets](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#datasets)  
+> [:mag_right: Zoekcriteria tegengestelde bronnen]()  
+> [:brain: Conclusie]()  
+> [:scroll: Bronnen](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#bronnen)  
