@@ -31,8 +31,8 @@ Jaar 20/21 Klas ID4
 > * NEW ["De Sinterklaastraditie mét Zwarte Piet moet blijven zoals hij is"?](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#onderzoek--de-sinterklaastraditie-m%C3%A9t-zwarte-piet-moet-blijven-zoals-hij-is)
 > * NEW [Nederlanders hechten aan Zwarte Piet, maar meningen verschuiven](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#onderzoek-nederlanders-hechten-aan-zwarte-piet-maar-meningen-verschuiven)  
   
-[:mag_right: Zoekcriteria tegengestelde bronnen]()  
-[:brain: Conclusie]()  
+[:mag_right: Zoekcriteria tegengestelde bronnen](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#zoekcriteria-tegengestelde-bronnen)  
+[:brain: Conclusie](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#overkoepelende-conclusie)  
 [:scroll: Bronnen](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#bronnen)  
 
  
