@@ -48,8 +48,8 @@ Met het onderwerp "identiteit" ben ik gaan brainstormen om zo een controverse te
 * Linken naar bronnen aangepast naar werkende links. Er gebeurde iets raars met de URL van bepaalde bronnen uit Google Scholar. Maar dat is nu opgelost.
 
 ### Toets 2
-* Overkoepelende conclusie
-* Zoekcriteria tegengestelde bronnen
+* [Overkoepelende conclusie](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#overkoepelende-conclusie)  
+* [Zoekcriteria tegengestelde bronnen](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#zoekcriteria-tegengestelde-bronnen)  
 
 
 ## MindMap  
