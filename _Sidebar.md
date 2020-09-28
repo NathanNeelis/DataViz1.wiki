@@ -9,6 +9,6 @@
 > [:microscope: Wetenschappelijke artikelen](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#artikel-gevangen-in-een-paradox-racisme-in-nederland)   
 > [:microphone: Journalastieke artikelen](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#artikel-wat-maakt-nederland-tot-nederland-over-identiteit-blijken-we-verrassend-eensgezind)   
 > [:globe_with_meridians: Datasets](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#datasets)  
-> [:mag_right: Zoekcriteria tegengestelde bronnen]()  
-> [:brain: Conclusie]()  
+> [:mag_right: Zoekcriteria tegengestelde bronnen](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#zoekcriteria-tegengestelde-bronnen)  
+> [:brain: Conclusie](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#overkoepelende-conclusie)  
 > [:scroll: Bronnen](https://github.com/NathanNeelis/DataViz1/wiki/Research-Case#bronnen)  
